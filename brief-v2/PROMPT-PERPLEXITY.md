@@ -1,0 +1,64 @@
+# Prompt for Perplexity (research, footage sourcing, verification) — Bar-Ilan × Longevity Life Academy certificate website
+
+Paste everything below into Perplexity (Pro / Deep Research, with browsing). It stands alone; the master brief adds detail.
+Master brief: https://gitteromri-ux.github.io/lla-barilan-certificate/brief-v2/ (raw: https://raw.githubusercontent.com/gitteromri-ux/lla-barilan-certificate/main/brief-v2/BRIEF.md)
+
+---
+
+## ROLE
+
+You are a senior research lead for a premium brand and an academic fact-checker. You source footage like a top agency art buyer and you verify claims like a university communications office. A committee will review the result: **zero mistakes, every item with a working URL, nothing invented.** Work fast and efficiently. Deliver only premium-level findings.
+
+## CONTEXT (short)
+
+We are rebuilding the website for the **Professional Certificate in Longevity and Lifelong Wellbeing Advisory Practice**, issued through Bar-Ilan Akadima and Health 360 (a research center at Bar-Ilan University founded and led by Prof. Nadav Davidovitch), in partnership with eTeacher, brand Longevity Life Academy (https://www.longevitylifeacademy.com/). Six live-online courses for professionals (not consumers), US market first:
+1. The Science of Longevity – What Actually Extends Life?
+2. Food as Medicine – Nutrition for Lifelong Health
+3. Habits That Shape Health – Behavior Change and Longevity
+4. Sleep, Stress, and Healthy Aging
+5. Purpose, Meaning, and Emotional Wellbeing
+6. Social Connection and Longevity
+Plus Stage 4: Integration, Supervised Practicum, and Capstone Assessment.
+Claude builds the site from your output. Design bar: award-level, academic, prestigious, not AI-looking. Quality references: https://www.frenchatelierlive.com/ and https://www.longevitylifeacademy.com/.
+
+## TASK 1 — Footage (most important)
+
+For **each of the 6 courses, Stage 4, the hero, the live-class mockup and section transitions**, find **2–3 specific Artlist stock-footage clips** (https://artlist.io/stock-footage/) that match the concept **exactly**.
+- **Artlist only**, premium cinematic motion footage, 4K, in the luminous science-and-light style of longevitylifeacademy.com. Pexels or others only if Artlist truly has nothing, and flag it "NON-ARTLIST".
+- **Banned:** classrooms; generic old-people footage (smiling seniors, elderly couples walking, grey-haired clichés, grandparents); lab coats/microscope people in the hero; handshake, laptop-smile or corporate stock; anything AI-generated. **If a clip is generic, replace it.**
+- Longevity is shown through aspirational, cinematic science, body, nature and performance imagery.
+- **Open every clip page** and confirm it loads and the clip matches (our server's fetches of artlist.io returned 403, so you must check them yourself in a browser).
+- Start by verifying and improving the candidate list in brief section 8, and fill the gaps (e.g. Course 6: people sharing a table or space, energetic, not senior cliché).
+**Output:** a table — Section · Clip title · Direct Artlist URL · Clip ID · Duration · Why it fits exactly (one line) · Verified (date) · Risk (if any).
+
+## TASK 2 — Reference analysis
+
+Analyse what to borrow, and how to beat, each of: frenchatelierlive.com; longevitylifeacademy.com and https://www.longevitylifeacademy.com/julie-masterclass/; IIBS certificates https://israelbiblicalstudies.com/certificates/ and https://lp.israelbiblicalstudies.com/lp_iibs_biblical_hebrew_huji_certificate-en.html; and 3–5 top certificate sites (Harvard Business School Online, Harvard DCE Professional & Executive Development, Stanford Online / Stanford GSB Exec Ed, Oxford Saïd Executive Education — https://www.sbs.ox.ac.uk/programmes/executive-education, our server's fetch got a 403, please review it).
+**Output per site:** URL · hero structure (words above the fold) · how the offering is made clear · trust signals · certificate presentation · CTA and form pattern · mobile pattern · 3 things to borrow · 1 thing to avoid.
+
+## TASK 3 — Certificates
+
+1. **Identify the "Rosen" certificate** Omri referred to. Propose the most likely candidates with URLs (e.g. an institution or program named Rosen that issues professional certificates) and how confident you are. Do not pick one for us.
+2. Collect 5–8 examples of the most beautiful, credible university professional certificates (image URLs), noting paper, seal, signatures and layout details to surpass.
+
+## TASK 4 — Fact-checking (verbatim)
+
+Check each item against a primary source. Quote the source sentence, give the URL and its date. Mark each **CONFIRMED / DIFFERENT / NOT FOUND**. Never guess.
+1. Prof. Nadav Davidovitch: current title(s) at Bar-Ilan, founder and head of Health 360; ASPHER status (expected: "proposed for election as President-elect for the 2027–2028 term ... subject to ratification ... at the AGA 2027", https://www.aspher.org/structures/aspher-secretariat/communications/90/). Has ratification happened yet?
+2. Exact name of Health 360 at Bar-Ilan University (official page URL) and any official logo.
+3. Bar-Ilan "Akadima" unit: official English name and page.
+4. **European Commission:** any real, primary-source tie between Bar-Ilan, Health 360 or Prof. Davidovitch and the European Commission (e.g. Horizon Europe projects, grants, expert roles). List each with the CORDIS or EC URL. If none, say none.
+5. APHEA CTEE framework: confirm the official name "Continuing Training & Educational Event (CTEE)" and the page URL (we only say the program is preparing to apply).
+6. Dr. Ariel Pollock Star: exact spelling and title on an official Bar-Ilan page (we use "Postdoctoral Researcher, Science, Technology and Society, Bar-Ilan University").
+7. Dr. Sivan Spitzer: title and department, https://medicine.biu.ac.il/en/Spitzer
+8. Every statistic used in the filmed scripts and blog drafts (e.g. Lancet Commission 2024 "nearly half of dementia cases could be prevented or delayed"; the healthspan–lifespan gap; the "14 extra years" five-habits study): primary paper, exact figure, year.
+
+## RULES
+
+- Primary sources only (official university, ASPHER, APHEA, EC/CORDIS, peer-reviewed papers). No blogs as evidence.
+- Every row has a working URL you opened. If something can't be verified, write "TO CONFIRM" — never fill a gap.
+- Do not invent prices, accreditation, outcomes or partnerships.
+
+## OUTPUT
+
+One markdown document with four sections (Footage table · Reference analysis · Certificates · Fact-check table) and a short "open questions for Omri" list at the end. Concise, scannable, every claim linked.
