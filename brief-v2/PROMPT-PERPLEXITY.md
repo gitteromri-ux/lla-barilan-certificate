@@ -38,8 +38,11 @@ Analyse what to borrow, and how to beat, each of: frenchatelierlive.com; longevi
 
 ## TASK 3 — Certificates
 
-1. **Identify the "Rosen" certificate** Omri referred to. Propose the most likely candidates with URLs (e.g. an institution or program named Rosen that issues professional certificates) and how confident you are. Do not pick one for us.
-2. Collect 5–8 examples of the most beautiful, credible university professional certificates (image URLs), noting paper, seal, signatures and layout details to surpass.
+Omri's "Rosen" is the **Rosen School of Hebrew** (https://rosenhebrewschool.com/certificates/), an eTeacher Group online school partnered with the Hebrew University of Jerusalem. It shows two certificates: "Academic Achievement" (accredited by HUJI) and "Certificate of Achievement". We have saved these plus IIBS (×2), Harvard Extension School, MIT Professional Education and Stanford Engineering certificate images in the master brief (section 11.1).
+
+1. Confirm the Rosen School of Hebrew identification: quote the page line that names it and the Hebrew University partnership.
+2. Add 2–3 more premium university professional certificates with public images (candidates: Wharton Executive Education / Wharton Online, Rothberg International School of the Hebrew University, Tel Aviv University executive education, Harvard Kennedy School / Harvard DCE). Only include one if you open the image.
+3. For each reference (ours and yours), describe: border, seal, signature block, paper texture, typography, security/verification features, what to borrow, what to beat.
 
 ## TASK 4 — Fact-checking (verbatim)
 

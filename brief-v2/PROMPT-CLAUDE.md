@@ -53,7 +53,16 @@ Approved, clear, clean, concise, professional. No wrong promises: no accreditati
 6. **Live format** — Zoom-class mockup (HTML/CSS, faculty on screen, short captioned clip from the filmed scripts) plus core facts. Label "Illustrative".
 7. **Faculty** — MasterClass-style portraits that open short films; Nadav with exact ASPHER wording; instructors (names TO CONFIRM).
 8. **Institutions** — one striking credibility band: Bar-Ilan / Akadima / Health 360, LLA with eTeacher, the European point stated accurately; no logo soup; APHEA line small.
-9. **The certificate** — 3D reveal (paper texture, guilloche, embossed seal, light sweep, tilt), signed by Prof. Nadav Davidovitch and the program instructor (mock signatures until supplied), caption "Proposed award, subject to final institutional approval". Study IIBS certificates and make ours 50x better. Never in the hero or first fold.
+9. **The certificate** — 3D reveal (paper texture, guilloche, embossed seal, light sweep, tilt), signed by Prof. Nadav Davidovitch and the program instructor (mock signatures until supplied), caption "Proposed award, subject to final institutional approval". Study the certificate references below and make ours 50x better. Never in the hero or first fold.
+
+**Certificate references (identified and saved; images and notes in master brief section 11.1, folder https://gitteromri-ux.github.io/lla-barilan-certificate/brief-v2/ref-certificates/):**
+- Rosen School of Hebrew, "Academic Achievement" (accredited by the Hebrew University of Jerusalem) and "Certificate of Achievement": https://rosenhebrewschool.com/certificates/ — Omri's "Rosen". Two-logo header, two-signature block; beat its loud palm-leaf frame, plain sans type, no seal.
+- IIBS certificates (Hebrew University-accredited course and program certificates): https://israelbiblicalstudies.com/certificates/ — gold/turquoise frame, paper texture, embossed copper seal between two signatures.
+- Harvard University Extension School graduate certificate: textured cotton paper, spaced small caps, shield, credential ID (CeDiD) for validation. The best of the set.
+- MIT Professional Education Certificate of Completion: https://professionalprograms.mit.edu/certificateslp/ — clear hierarchy, central seal, three signatures with titles.
+- Stanford Engineering, Center for Global & Online Education, Certificate of Achievement (sample): cardinal frame, three signatures; Stanford records digital credentials on a blockchain for verification.
+
+**Our certificate must beat all of them:** signed by **Prof. Nadav Davidovitch** and **the program instructor** (mock signatures, marked, until supplied); **Bar-Ilan Health 360 + Longevity Life Academy** lockup; wording only "Professional Certificate in Longevity and Lifelong Wellbeing Advisory Practice", "Issued through Bar-Ilan Akadima and Health 360, in partnership with eTeacher", caption "Proposed award, subject to final institutional approval"; heavyweight ivory cotton paper; fine engraved guilloche foil border; foil/blind-emboss seal (needs Bar-Ilan approval); Instrument Serif title and recipient name; security details (serial/certificate ID, microtext, verification QR only if approved); **3D showcase in fold 9, lower on the page, never in the hero or first fold.**
 10. **Admission, pathways and timeline** — one clean panel, approved facts only.
 11. **Journal (blog)** — articles grouped by course, 3 per course (8 drafts exist in `content/blog/`; add ~10, primary sources only, labelled draft pending academic review).
 12. **FAQ** — 8–10 questions answered only from the proposal.
@@ -94,7 +103,7 @@ Colours: `#3D6394` royal blue, `#314C77`, `#E8F1FF`, navy `#040D24`, `#0A1E3A`, 
 - [ ] Every course has its own on-concept Artlist footage; **if any clip is generic, replace it**; no classrooms, no senior clichés, no AI.
 - [ ] Every claim traceable to the facts above; APHEA line exact; no price, accreditation, outcome or EC claims; ASPHER wording exact.
 - [ ] Method model, course scroll and certificate reveal work by touch, mouse and keyboard, with reduced-motion fallbacks.
-- [ ] Certificate only in fold 9.
+- [ ] Certificate only in fold 9 (3D showcase lower on the page, never hero/first fold); signed by Prof. Nadav Davidovitch + instructor; Bar-Ilan Health 360 + LLA; visibly more premium than the Rosen, IIBS, Harvard, MIT and Stanford references.
 - [ ] Form: staging POST returns 200; lead appears in the eTeacher CRM (Omri confirms); UTMs and click IDs captured; both qualifying questions sent; success/error states.
 - [ ] WhatsApp + floating CTA + mobile sticky bar match the references and never cover the form.
 - [ ] Responsive at 390, 768, 1440 px; tested on Chrome Android.
@@ -104,4 +113,4 @@ Colours: `#3D6394` royal blue, `#314C77`, `#E8F1FF`, navy `#040D24`, `#0A1E3A`, 
 
 ## WHAT IS STILL MISSING (ask, do not invent)
 
-Tuition; certificate ProductID/CampaignID; WhatsApp number; session-by-session syllabus and async layout; instructor names, photos and signature; academic director; Nadav's signature file; seal approval; official name of the method; any EC tie; final film masters; start-date wording; Health 360 logo; ASPHER logo permission; which "Rosen" certificate is meant; Bar-Ilan approvals of copy and branding.
+Tuition; certificate ProductID/CampaignID; WhatsApp number; session-by-session syllabus and async layout; instructor names, photos and signature; academic director; Nadav's signature file; seal approval; official name of the method; any EC tie; final film masters; start-date wording; Health 360 logo; ASPHER logo permission; Bar-Ilan approvals of copy and branding.

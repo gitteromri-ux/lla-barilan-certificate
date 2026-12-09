@@ -298,9 +298,36 @@ Inspected live on 10 Dec 2026:
 
 - **Wording (proposal):** "Professional Certificate in Longevity and Lifelong Wellbeing Advisory Practice"; "Issued through Bar-Ilan Akadima and Health 360, in partnership with eTeacher"; designation "Certified Longevity and Lifelong Wellbeing Advisor" (proposed). Site caption: "Proposed award, subject to final institutional approval."
 - **Signatures (Omri, 10 Dec):** Prof. Nadav Davidovitch and the program instructor. **Need:** the instructor's name and title, and real signature files; until then use clearly marked mock signatures.
-- **Design:** perfectly designed, professional, credible: heavyweight paper texture, fine guilloche border, blind-emboss seal (LLA x Bar-Ilan Health 360 roundel; **needs Bar-Ilan branding approval**), Instrument Serif title, serial and date lines. 50x better than the references.
-- **References to study and surpass:** IIBS certificates https://israelbiblicalstudies.com/certificates/ and the HUJI certificate page https://lp.israelbiblicalstudies.com/lp_iibs_biblical_hebrew_huji_certificate-en.html; **"Rosen" certificates: TO CONFIRM which institution Omri means; ask him; Perplexity proposes candidates.**
-- **3D presentation:** CSS 3D or Three.js plane with paper normal map, light sweep across the emboss, slight tilt on pointer or gyro, high-res flat view on click. **Not in the hero, not in the first fold.**
+- **Brands on the certificate:** Bar-Ilan Health 360 (Bar-Ilan logo / Akadima; Health 360 logo not available, see section 14) and Longevity Life Academy. No seal design is approved yet.
+
+### 11.1 Certificate references (identified and saved, 10 Dec 2026)
+
+**"Rosen" = the Rosen School of Hebrew** (https://rosenhebrewschool.com/), an online Modern Hebrew school that offers courses "in Partnership with the Hebrew University of Jerusalem" and is an eTeacher Group brand (repo `materials/IAC.md` uses the lockup "Rosen School of Hebrew | by eTeacher Group"). Its certificates page https://rosenhebrewschool.com/certificates/ shows two certificates: "Academic Achievement", "accredited by HUJI", and "Certificate of Achievement" for the participation track. Omri's words: "Rosen hebrew school read onljne or check other ones." Both Rosen certificates are saved below.
+
+| # | Certificate | Source page | Image (saved in repo) | What to borrow · what to beat |
+|---|---|---|---|---|
+| 1 | Rosen School of Hebrew · "Academic Achievement" (Modern Hebrew, accredited by HUJI) | https://rosenhebrewschool.com/certificates/ | [view](ref-certificates/rosen-school-of-hebrew-academic-achievement-huji.jpg)<br>![rosen-school-of-hebrew-academic-achievement-huji.jpg](ref-certificates/rosen-school-of-hebrew-academic-achievement-huji.jpg) | Two-logo header (school left, Hebrew University right), two-signature block (Rosen academic director + Hebrew University academic director), small Hebrew track label. Beat: loud blue palm-leaf frame, thin Arial-like type, no seal, no security details. |
+| 2 | Rosen School of Hebrew · "Certificate of Achievement" (participation track) | https://rosenhebrewschool.com/certificates/ | [view](ref-certificates/rosen-school-of-hebrew-certificate-of-achievement.jpg)<br>![rosen-school-of-hebrew-certificate-of-achievement.jpg](ref-certificates/rosen-school-of-hebrew-certificate-of-achievement.jpg) | Coral variant of the same layout; signatories include eTeacher Group founder & CEO. Same weaknesses. |
+| 3 | IIBS · "Academic Achievement", Biblical Hebrew, accredited by the Hebrew University of Jerusalem | https://israelbiblicalstudies.com/certificates/ | [view](ref-certificates/iibs-academic-achievement-huji.jpg)<br>![iibs-academic-achievement-huji.jpg](ref-certificates/iibs-academic-achievement-huji.jpg) | Gold frame, subtle paper texture, faint watermark graphic, embossed copper seal centred at the bottom between two signatures. Beat: italic title feels dated; seal is small; watermark clashes with the text. |
+| 4 | IIBS · "Certificate of Achievement", Hebraic Context of the Bible Program | https://israelbiblicalstudies.com/certificates/ | [view](ref-certificates/iibs-certificate-of-achievement-hebraic-context.jpg)<br>![iibs-certificate-of-achievement-hebraic-context.jpg](ref-certificates/iibs-certificate-of-achievement-hebraic-context.jpg) | Lists the courses in the program, turquoise frame, embossed seal. Same weaknesses. |
+| 5 | Harvard University Extension School · graduate certificate (data analytics, 2025), e-credential PDF | https://tomgherman.com/wp-content/uploads/2025/10/Tom-Herman-Harvard-Data-Analytics-Graduate-Certificate-CeD.25XP-P88L-TLNC.pdf (graduate's public copy; Harvard page: https://extension.harvard.edu/academics/graduate-certificates/) | [view](ref-certificates/harvard-extension-school-graduate-certificate.jpg)<br>![harvard-extension-school-graduate-certificate.jpg](ref-certificates/harvard-extension-school-graduate-certificate.jpg) | **Best of the set.** Heavy textured cotton paper, spaced small-caps university name, shield, generous margins, one centred signature, **credential ID top left (CeDiD)** for validation. Beat: a thin gold-foil guilloche border, foil seal, two signatures. |
+| 6 | MIT Professional Education · Certificate of Completion | https://professionalprograms.mit.edu/certificateslp/ | [view](ref-certificates/mit-professional-education-certificate-of-completion.jpg)<br>![mit-professional-education-certificate-of-completion.jpg](ref-certificates/mit-professional-education-certificate-of-completion.jpg) | Clear hierarchy, seal in the middle, three signatures with titles, hours of effort and dates. Beat: plain white background, no border. |
+| 7 | Stanford Engineering · Center for Global & Online Education · Certificate of Achievement (sample) | https://cgoe.stanford.edu/news-perspectives/2023/stanford-online-now-issues-digital-stanford-credentials-make-it-easy | [view](ref-certificates/stanford-engineering-cg-online-education-certificate-of-achievement-sample.jpg)<br>![stanford-engineering-cg-online-education-certificate-of-achievement-sample.jpg](ref-certificates/stanford-engineering-cg-online-education-certificate-of-achievement-sample.jpg) | Cardinal frame, three signatures with full titles. Only 500 px, and marked "SAMPLE". Stanford says its digital credentials are recorded on a blockchain for verification (https://online.stanford.edu/digital-credential). |
+
+Not included: Wharton Online and Wharton's executive-education credentials pages (https://achievements.wharton.upenn.edu/, https://execedbadges.wharton.upenn.edu/) and the Rothberg International School pages did not show a public certificate image when checked on 10 Dec 2026. The Harvard GSD Executive Education "Certificate.jpg" is a photo of people holding folders, not a certificate.
+
+### 11.2 Spec: ours must beat these
+
+1. **Signatories:** two signatures only, **Prof. Nadav Davidovitch** (left) and **the program instructor** (right), each with name and exact title. Mock signatures, clearly marked, until the real signature files arrive.
+2. **Brands:** Bar-Ilan Health 360 + Longevity Life Academy lockup at the top (LLA first, Bar-Ilan prominent, as in section 9). No APHEA, ASPHER or EC marks.
+3. **Wording:** only the approved wording above; "Proposed award, subject to final institutional approval" until Bar-Ilan approves.
+4. **Paper:** heavyweight cotton or mould-made texture with visible fibre, warm ivory; subtle watermark of the seal in the centre, lighter than IIBS's.
+5. **Border:** fine engraved guilloche border in metallic gold or platinum foil (simulated on screen with a foil shader / highlight sweep), much finer than the Rosen and IIBS frames.
+6. **Seal:** foil or blind-emboss roundel (LLA × Bar-Ilan Health 360), centred at the bottom between the signatures; relief lit so it catches light when the certificate tilts. **Seal design needs Bar-Ilan approval.**
+7. **Typography:** Instrument Serif for the title and the recipient name; Inter in small caps, letter-spaced, for the university and brand lines. No Arial-like sans.
+8. **Security details:** unique serial / certificate ID, issue date, fine-line microtext band, and optionally a verification QR code or URL. Only if eTeacher and Bar-Ilan approve a verification system; otherwise show the ID as a design element marked mock.
+9. **3D showcase:** CSS 3D or Three.js plane with paper normal map, foil light sweep, emboss relief, slight tilt on pointer or gyro, high-res flat view on click; reduced-motion = static angled view. **Placed in fold 9, lower on the page, after syllabus/method and before admission. Never in the hero or first fold.**
+10. **Side by side:** at review, show ours next to the seven references; ours must read as the most credible and most premium at a glance.
 
 ---
 
@@ -345,10 +372,9 @@ Inspected live on 10 Dec 2026:
 10. **Final film masters** (the five are second cuts); whether Ariel 01 was filmed; whether Dr. Sivan Spitzer was filmed.
 11. **Start-date wording** (February 2027 is "subject to" targets and approvals).
 12. Health 360 logo; ASPHER logo permission; Bar-Ilan brand book.
-13. Which **"Rosen" certificate** Omri means.
-14. Access to the Drive shoot folder and the agency Drive folder "Bar-Ilan × LLA | Teleprompter scripts | December 3".
-15. **Bar-Ilan approvals** (Matan's list): syllabus and content for publication, certificate name, partnership and branding wording, presentation of academics, APHEA wording.
-16. Spelling of **Dr. Ariel Pollock Star**: the production deck and her LinkedIn URL use "Pollock Star"; the film handoff notes write "Pollack-Starr". Use **Pollock Star** and confirm against an official Bar-Ilan page.
+13. Access to the Drive shoot folder and the agency Drive folder "Bar-Ilan × LLA | Teleprompter scripts | December 3".
+14. **Bar-Ilan approvals** (Matan's list): syllabus and content for publication, certificate name, partnership and branding wording, presentation of academics, APHEA wording.
+15. Spelling of **Dr. Ariel Pollock Star**: the production deck and her LinkedIn URL use "Pollock Star"; the film handoff notes write "Pollack-Starr". Use **Pollock Star** and confirm against an official Bar-Ilan page.
 
 ---
 
