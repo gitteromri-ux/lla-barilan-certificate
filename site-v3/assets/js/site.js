@@ -133,7 +133,7 @@
   }
 
   /* ---------- reveal ---------- */
-  var rv = $$('.fold-head, .lede, .who-list li, .glance, .model-legend li, .strand, .sequence, .outcomes-list li, .scope-line, .ledger div, .zoom, .portrait, .roles div, .inst-grid > div, .aphea, .cert-text p, .paths article, .adm-grid > div, .jcard, .faq-list details, .lead');
+  var rv = $$('.facts > div, .pricecard, .chips li, .ccard, .steps li, .courses-after, .acad-p, .fold-head, .lede, .who-list li, .glance, .model-legend li, .strand, .sequence, .outcomes-list li, .scope-line, .ledger div, .zoom, .portrait, .roles div, .inst-grid > div, .aphea, .cert-text p, .paths article, .adm-grid > div, .jcard, .faq-list details, .lead');
   rv.forEach(function (el) {
     el.classList.add('rv');
     var sibs = el.parentNode ? Array.prototype.indexOf.call(el.parentNode.children, el) : 0;
@@ -175,6 +175,7 @@
     l.addEventListener('click', function () { mark(l.dataset.stage); });
   });
   var scene = $('.model-scene'), cyc = 0, hold = false;
+  if (scene) {
   legend.forEach(function (l) { l.addEventListener('mouseenter', function () { hold = true; }); l.addEventListener('mouseleave', function () { hold = false; }); });
   if (!reduce) setInterval(function () {
     if (hold) return; var r = scene.getBoundingClientRect();
@@ -190,6 +191,7 @@
     });
     scene.addEventListener('pointerleave', function () { stack.style.removeProperty('--rz'); stack.style.removeProperty('--rx'); });
   }
+  }
 
   /* ---------- courses ---------- */
   var track = $('#track'), cnum = $('#cnum'), cards = $$('.course'), countEl = $('.courses-count');
@@ -199,7 +201,7 @@
     if (n === 'S4') { countEl.innerHTML = '<b>Stage 4</b>'; }
     else { countEl.innerHTML = '<b id="cnum">' + n + '</b> / 06'; }
   }
-  track.addEventListener('scroll', function () {
+  if (track) track.addEventListener('scroll', function () {
     var mid = track.scrollLeft + track.clientWidth / 2, best = 0, bd = 1e9;
     cards.forEach(function (c, i) { var d = Math.abs(c.offsetLeft + c.offsetWidth / 2 - mid); if (d < bd) { bd = d; best = i; } });
     setCount(best);
@@ -223,8 +225,8 @@
     if (lastFocus) lastFocus.focus();
   }
   $$('[data-open]').forEach(function (b) { b.addEventListener('click', function () { openDrawer(b.closest('.course')); }); });
-  $$('[data-close]', drawer).forEach(function (b) { b.addEventListener('click', closeDrawer); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { if (!drawer.hidden) closeDrawer(); if (!menu.hidden) setMenu(false); } });
+  if (drawer) $$('[data-close]', drawer).forEach(function (b) { b.addEventListener('click', closeDrawer); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { if (drawer && !drawer.hidden) closeDrawer(); if (!menu.hidden) setMenu(false); } });
 
   /* ---------- certificate tilt ---------- */
   var cert = $('#cert'), cs = $('.cert-scene');
@@ -241,18 +243,18 @@
 
   /* ---------- scroll-driven motion (GSAP) ---------- */
   function motion() {
-    if (reduce || !window.gsap || !window.ScrollTrigger) { stack.style.setProperty('--p', 1); return; }
+    if (reduce || !window.gsap || !window.ScrollTrigger) { if (stack) stack.style.setProperty('--p', 1); return; }
     gsap.registerPlugin(ScrollTrigger);
-    stack.style.setProperty('--p', 0);
+    if (stack) { stack.style.setProperty('--p', 0);
     ScrollTrigger.create({
       trigger: '.model-scene', start: 'top 85%', end: 'center 45%', scrub: 0.5,
       onUpdate: function (s) { stack.style.setProperty('--p', s.progress.toFixed(3)); }
-    });
+    }); }
     gsap.fromTo(cert, { '--mx': '0%' }, { '--mx': '100%', ease: 'none', scrollTrigger: { trigger: cs, start: 'top 90%', end: 'bottom 10%', scrub: 0.6 } });
     gsap.fromTo(cert, { '--ry': '-36deg', '--rx': '20deg' }, { '--ry': '-13deg', '--rx': '8deg', ease: 'none', scrollTrigger: { trigger: cs, start: 'top 95%', end: 'center 55%', scrub: 0.6 } });
 
     var mm = gsap.matchMedia();
-    mm.add('(min-width: 861px)', function () {
+    if (track) mm.add('(min-width: 861px)', function () {
       var sec = $('.courses'); sec.classList.add('pin');
       track.scrollLeft = 0;
       var dist = function () { return Math.max(0, track.scrollWidth - window.innerWidth); };
