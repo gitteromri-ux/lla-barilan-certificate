@@ -127,7 +127,7 @@
   var auto = function (delay) { return reduce ? false : { delay: delay, disableOnInteraction: false, pauseOnMouseEnter: true }; };
   if (window.Swiper) {
     var c1 = ctrl('steps');
-    swipers.steps = new window.Swiper('.steps-sw', {
+    if ($('.steps-sw')) swipers.steps = new window.Swiper('.steps-sw', {
       updateOnImagesReady: false,
       effect: 'cards', grabCursor: true, speed: 700,
       cardsEffect: { perSlideOffset: 9, perSlideRotate: 3, rotate: true, slideShadows: false },
@@ -160,7 +160,7 @@
     function updCount(sw) { if (c3.count) c3.count.textContent = String(sw.realIndex + 1).padStart(2, '0') + ' / ' + String(sw.slides.length).padStart(2, '0'); }
     function playActive(sw) { if (!sw.el.__near) return; sw.slides.forEach(function (s, i) { var v = s.querySelector('video'); if (!v) return; if (i === sw.activeIndex) play(v); else { poster(v); pause(v); } }); }
     var c4 = ctrl('mom');
-    swipers.mom = new window.Swiper('.mom-sw', {
+    if ($('.mom-sw')) swipers.mom = new window.Swiper('.mom-sw', {
       updateOnImagesReady: false,
       slidesPerView: 'auto', spaceBetween: 16, loop: true, grabCursor: true, speed: 900, watchSlidesProgress: true,
       pagination: { el: c4.pg, clickable: true }, navigation: { nextEl: c4.next, prevEl: c4.prev },
@@ -340,7 +340,7 @@
   dets.forEach(function (d, i) { d.addEventListener('toggle', function () { if (!d.open) return; dets.forEach(function (o) { if (o !== d) o.open = false; }); track('faq_open', { faq_index: i + 1 }); if (motion) window.ScrollTrigger.refresh(); }); });
 
   /* ---------- WhatsApp ---------- */
-  if (wa && cfg.whatsapp) wa.href = 'https://wa.me/' + cfg.whatsapp + '?text=' + encodeURIComponent('Hello, I would like information about the Professional Certificate in Longevity and Lifelong Wellbeing Advisory Practice.');
+  if (wa && cfg.whatsapp) wa.href = 'https://wa.me/' + cfg.whatsapp + '?text=' + encodeURIComponent('Hello, I would like information about the Certificate in Longevity and Lifelong Wellbeing Advisory Practice.');
 
   /* ---------- Lead form ---------- */
   var form = document.getElementById('lead-form');
