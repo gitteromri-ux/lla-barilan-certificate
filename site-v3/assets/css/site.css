@@ -558,3 +558,7 @@ h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.45rem,2.1vw,1.9rem
 @media (min-width:761px){
   .hero[data-hero=nadav] .hero-copy > p:not(.hero-credit),.hero[data-hero=live] .hero-copy > p:not(.hero-credit),.hero[data-hero=science] .hero-copy > p:not(.hero-credit){max-width:min(430px,30vw)}
 }
+
+/* who: plain lines, no chips */
+.who-lines{border-top:1px solid var(--ink);margin:26px 0 22px}
+.who-lines li{list-style:none;padding:15px 0;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:clamp(1.15rem,1.6vw,1.45rem);line-height:1.25}
