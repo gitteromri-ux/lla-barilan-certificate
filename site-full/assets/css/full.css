@@ -289,3 +289,9 @@ button.btn{font-family:inherit}
 .hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(2,9,28,.55) 0%,rgba(2,9,28,.3) 45%,rgba(2,9,28,0) 75%)}
 .hero .issuer{text-shadow:0 1px 8px rgba(2,9,28,.8)}
 @media (max-width:760px){.hero:before{background:rgba(2,9,28,.35)}}
+.lmap{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--navy);margin-top:8px}
+.lm{padding:16px 18px 16px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--ink2)}
+.lm b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
+.lm+.lm{border-left:1px solid var(--line);padding-left:18px}
+.lmap+.glance{border-top:0;margin-top:0}
+@media (max-width:760px){.lmap{grid-template-columns:1fr 1fr}.lm:nth-child(3){border-left:0;padding-left:0}}
