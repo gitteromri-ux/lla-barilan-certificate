@@ -144,7 +144,7 @@
     });
     var c3 = ctrl('cur');
     var colors = $$('.cur-sw .course').map(function (c) { return getComputedStyle(c).getPropertyValue('--c').trim() || '#9FD8FF'; });
-    swipers.cur = new window.Swiper('.cur-sw', {
+    if ($('.cur-sw')) swipers.cur = new window.Swiper('.cur-sw', {
       updateOnImagesReady: false,
       effect: 'coverflow', centeredSlides: true, slidesPerView: 'auto', loop: true, spaceBetween: 14, grabCursor: true, speed: 800, watchSlidesProgress: true,
       coverflowEffect: { rotate: 10, stretch: 0, depth: 140, modifier: 1, slideShadows: false },
