@@ -295,3 +295,6 @@ button.btn{font-family:inherit}
 .lm+.lm{border-left:1px solid var(--line);padding-left:18px}
 .lmap+.glance{border-top:0;margin-top:0}
 @media (max-width:760px){.lmap{grid-template-columns:1fr 1fr}.lm:nth-child(3){border-left:0;padding-left:0}}
+.plan .price{font-size:40px;line-height:1.1;margin-bottom:4px}
+.plan .price2{font-family:Inter,sans-serif;font-size:16px;color:rgba(255,255,255,.85);margin-bottom:18px}
+@media (max-width:760px){.plan .price{font-size:32px}}
