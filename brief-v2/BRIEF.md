@@ -20,15 +20,31 @@
 
 The current live site (https://gitteromri-ux.github.io/lla-barilan-certificate/site/, built 18 Nov) was **rejected** by Omri: "doesn't do service to a 6-module impressive course", "doesn't match the program", generic imagery, and "2x too much text". It must be fully rebuilt, not reskinned. **Do not change or delete the live site**; build the new one in a new path (section 12).
 
+### 0.1 HARD RULES added 10 Dec 2026 after the audit of the live site (override anything below that conflicts)
+
+Omri, 10 Dec 2026: "I don't even see any footage in the hero. Looks bad, very bad. Website headline folds unclear. I don't want your creative copywriting. The entire thing lacks professional models and prestige. Looks cheap."
+
+1. **Fold headlines are plain, clear and use approved wording only. No invented creative copywriting. Ever.** A headline names what the fold is, in words from the proposal, Matan's brief or Omri's approved lines: for example "The six courses", "Faculty", "The certificate", "Admission and pathways", "Frequently asked questions". No slogans, no wordplay, no rhetorical flourishes, no italic-gradient emphasis words. If a line is not in an approved source it is not on the site. The hero headline is the official programme name (4.1), or a line Omri has explicitly approved. Do not propose clever options.
+2. **Every fold has a clear, literal label** (eyebrow or headline) that matches the nav item, so a visitor always knows which fold they are in. Nav labels and fold headlines use the same words.
+3. **The hero has real, premium footage that visibly plays on every device.** Full-bleed, bright and clear (no heavy dark overlay and no purple wash; scrim only behind text, max about 35% black), autoplay, muted, loop, playsinline, with a poster that is the first frame of the same clip. It must also play on Android Chrome with Data Saver or "Remove animations" on: the reduced-motion fallback is a slow, high-quality looping clip or a still of the same footage at full brightness, never a dark blur. Test and prove it with a screenshot at 5 s on desktop and on a phone before showing anyone. The footage is premium Artlist or the shoot footage (Nadav, Ariel), never the stock in section 8's ban list.
+4. **Professional and prestigious, never cheap.** Academic authority first: university press and prestige-institution register (Bar-Ilan, Health 360, Prof. Nadav Davidovitch, named faculty on camera, citations), not course-funnel energy. No glass-card grids on every fold, no gradient pills and chips, no counters row, no marquee strip, no cookie banner covering the first screen, no floaters covering content.
+5. **Real faces and a real model.** Faculty shown on camera from the 3 Dec shoot. The method is shown as a professional model (section 3), not as four flat cards.
+6. **The certificate is shown as a designed object** (section 11), not described in a text card.
+7. **Nothing fake.** A form that does not send must not say "Thank you, we have received your request". No placeholder analytics IDs. No dates or "live online" wording that is not approved.
+8. **Less text.** Whole page about 1,500 words, not 3,000; hero about 20 words.
+
+
 ---
 
 ## 1. The hero
 
-**Headline: not locked.** Propose 3 to 5 options, short, confident, academic, in the register of these candidate directions:
-- "Teach the science of living well." (one headline idea seen in the production deck; a style reference, not mandated)
-- "Become the person others trust to explain how." (adapted from the deck line "Not a film about living longer. A film about becoming the person others trust to explain how.")
-- Other directions to explore: the professional role ("The longevity and wellbeing advisor"), evidence vs. hype, the Bar-Ilan Health 360 academic home.
-Omri picks. Every option must stay inside approved facts (no accreditation, outcome or partnership promises).
+**Headline (UPDATED 10 Dec 2026, see 0.1): plain and approved only.** Use the official programme name from 4.1 (or a line Omri has explicitly approved). Do **not** propose creative options. The earlier candidate directions below are **superseded and must not be used** ("Teach the science of living well." and "Become the person others trust to explain how." were style references from the production deck only, never wording for the site).
+
+~~**Headline: not locked.** Propose 3 to 5 options, short, confident, academic, in the register of these candidate directions:
+~~- "Teach the science of living well." (one headline idea seen in the production deck; a style reference, not mandated)
+~~- "Become the person others trust to explain how." (adapted from the deck line "Not a film about living longer. A film about becoming the person others trust to explain how.")
+~~- Other directions to explore: the professional role ("The longevity and wellbeing advisor"), evidence vs. hype, the Bar-Ilan Health 360 academic home.
+~~Omri picks. Every option must stay inside approved facts (no accreditation, outcome or partnership promises).
 
 **Subcopy:** one line, about 15 words maximum.
 
@@ -192,8 +208,8 @@ Rules: these are **second cuts, not approved finals**; the CloudFront URLs are a
 
 Each fold: **purpose · layout · motion · assets**. Vary rhythm fold to fold (full-bleed, editorial, interactive, quiet). Text minimal.
 
-1. **Hero** — film-led. Statement headline (options in section 1), one line (~15 words), two CTAs (`Request program information`, `Explore the courses`), signature visual. Nothing else above the fold, no stock people. *Motion:* film fades up from navy; one headline mask reveal. *Assets:* bespoke Artlist hero loop (section 8) or the 3D method model.
-2. **Who it's for** — opens with the short **shift manifesto**: three scroll-revealed lines (copy to be approved, e.g. "Longevity is full of promises." / "Few professionals can separate evidence from hype." / "This program trains the ones who can."). Then becoming the person others trust: the audience list (4.5) as an elegant scannable set and the at-a-glance line "6 courses · 30 live sessions · ~8 months · supervised capstone · non-clinical professional certificate". *Motion:* line-by-line reveal with a soft neon underline on the key word.
+1. **Hero** — film-led. Headline = official programme name or Omri-approved line only (0.1, no creative copy), one plain line (~15 words, approved wording), two CTAs (`Request program information`, `Explore the courses`), signature visual. Nothing else above the fold, no stock people. *Motion:* film fades up from navy; one headline mask reveal. *Assets:* bespoke Artlist hero loop (section 8) or the 3D method model.
+2. **Who it's for** — opens with the short **shift manifesto**: three scroll-revealed lines (**superseded by 0.1: use only lines Omri has approved from the scripts or the proposal; if none are approved, omit the manifesto and open with the audience list**; earlier example: "Longevity is full of promises." / "Few professionals can separate evidence from hype." / "This program trains the ones who can."). Then becoming the person others trust: the audience list (4.5) as an elegant scannable set and the at-a-glance line "6 courses · 30 live sessions · ~8 months · supervised capstone · non-clinical professional certificate". *Motion:* line-by-line reveal with a soft neon underline on the key word.
 3. **Our method** — interactive 3D, neon-lit scientific model whose **layers separate on scroll: Evidence, Practice, Judgment**, revealing the Assess → Plan → Support → Review cycle inside the Scope & Referral shell (section 3). *Motion:* scroll-scrubbed exploded view, depth of field; reduced-motion = static exploded diagram. *Assets:* built in code.
 4. **The six courses** — cinematic horizontal scroll (pinned): one full-bleed panel per course + a Stage 4 capstone panel; each with on-concept Artlist footage (section 8), number, title, one line, and its **outcome** phrased from the proposal's program goals (no promises). Tap opens a drawer: course paragraph, "4 live lessons × 90 min", related film, related Journal articles. Mobile: swipeable full-height cards with "01/06" counter.
 5. **What you'll be able to do** (NEW) — three concrete professional capabilities, large numerals, from proposal goals 7–10: (1) conduct and document a structured, non-diagnostic longevity and wellbeing assessment; (2) co-create an evidence-informed plan with measurable goals and follow-up; (3) apply behavior-change tools, keep professional boundaries and refer when needed. Small line: "within a clearly defined non-clinical advisory scope". No promises of jobs or income.
@@ -382,6 +398,9 @@ Not included: Wharton Online and Wharton's executive-education credentials pages
 
 **Done** = all 13 folds built to section 7; every claim traceable to section 16; every clip a verified, on-concept Artlist clip; forms post to eTeacher staging with 200; nothing below the section 0 standard reaches Omri.
 
+- [ ] **0.1 audit gate:** every fold headline is plain, literal and from an approved source (a table of headline to source is shipped with the build); no creative copy anywhere, footer tagline included.
+- [ ] **Hero footage proof:** screenshot at 5 s on 1440 and 390 px shows bright, clearly visible premium footage; `video.paused === false`, `currentTime > 0`; also verified with reduced motion and Data Saver on (fallback is full-brightness footage or still, not a dark blur).
+- [ ] No fake success: the form shows "Thank you" only after a 200 from the CRM; no placeholder IDs (G-XXXXXXXXXX, AW-, pixel) in the shipped code.
 - [ ] Design is award-level, not AI-looking, not monotonous, on brand, prestigious. **Any templated-looking section is reworked before it is shown.**
 - [ ] Hero: short headline, one line (about 15 words), two CTAs, nothing else; no stock people; no badges or stat row.
 - [ ] Text is about half of the 18 Nov site; no block over two short sentences outside accordions and the Journal.
@@ -434,3 +453,37 @@ Checked against the sources on 10 Dec 2026 (Israel time). "Proposal" = Matan Lyo
 | 29 | Shoot | Thursday 3 Dec 2026, Bar-Ilan campus; clips C0001–C0028 | Gmail crew threads 1 Dec 2026; handoff README 8 Dec 2026 | Confirmed |
 | 30 | Five cuts exist | Nadav 01, 02, 03; Ariel 02, 03 (second cut) | https://gitteromri-ux.github.io/nadav-films-handoff/films-v2/ (9 Dec 2026) | Confirmed; finals TO CONFIRM |
 | 31 | Certificate signatories | Nadav and the instructor | Omri, 10 Dec 2026 (chat) | Instructor name TO CONFIRM |
+
+---
+
+## 17. Known failures of the current site (audit of 10 Dec 2026)
+
+**Audited:** https://gitteromri-ux.github.io/lla-barilan-certificate/site/ (GitHub Pages, main). Last change to `site/` is commit 243a388 (18 Nov 2026); repo HEAD at audit time 37b901d (the brief). No newer site build exists on any branch. Checked with Chrome (Playwright) on 1440×900 desktop and 390×844 Android-Chrome emulation. Screenshots: `/workspace/shots/barilan-audit-*.png` on the box. **This is the build Omri rejected. Do not repeat any item below.**
+
+**Ranked by severity (S1 = must never ship, S2 = serious, S3 = fix).**
+
+| # | Sev | Fold | What is wrong | Fix |
+|---|---|---|---|---|
+| 1 | S1 | Hero | Footage is technically loaded and playing (3 clips, 0.9 to 3 MB, h264, muted, playsinline, poster present; hero-evidence 1920×1080, 10 s) but **you cannot see it**: a 92% to 15% black gradient plus a purple/blue colour grade sits on top, and on mobile the scrim is 40% to 100% black, so the phone shows a dark purple blur. | Bright full-bleed footage, scrim only behind the text (0.0, rule 3). |
+| 2 | S1 | Hero | The hero footage is banned stock: a bearded man at a microscope; an older woman talking to a bearded man on a sofa; two elderly men walking in a field. The best clip on the site (`hero-science`, glowing cell) exists but is not used in the hero. No Artlist, no shoot footage. | Premium Artlist or shoot footage (section 8). |
+| 3 | S1 | Hero, all video | With `prefers-reduced-motion` (Android "Remove animations") or Data Saver, the script never sets a video source: only the dark poster shows, no footage at all (verified: 0 video requests, 3 JPEGs only). | Reduced-motion fallback = full-brightness footage or still (rule 3). |
+| 4 | S1 | URL | The bare repo URL https://gitteromri-ux.github.io/lla-barilan-certificate/ is the 17 Nov **internal briefing page** ("Briefing for Omri Gitter", 13 Dec go-live) with **zero video elements**. Anyone who opens it sees no footage. The real site is under `/site/`. | The new site gets a clear public path and a root redirect; never link the briefing as "the website". |
+| 5 | S1 | Lead form | `crmEndpoint` is empty: the form **sends nothing** yet shows "Thank you. We have received your request." A lead would be lost with a false confirmation. GA4, Google Ads and Meta Pixel IDs are placeholders (G-XXXXXXXXXX), while the cookie banner says analytics is in use. | Post to the eTeacher CRM, success only on 200 (10.1). |
+| 6 | S1 | Every fold | **Headlines are invented creative copy, not approved wording, and several fold names do not match the nav.** Examples: "People are living longer. Living well takes expertise." (Why now); "A defined professional role: the longevity and wellbeing advisor."; "For professionals who already guide people."; "Four stages. Six courses. One professional sequence."; "Competence, demonstrated."; "Live, online and deliberately practical."; "With individuals, teams and communities."; "A university certificate, with a clear professional scope."; "Join the February 2027 semester."; "The science behind the program."; "Questions, answered plainly."; "Begin your path for February 2027."; footer tagline "Longevity, practiced." Half of each headline is italic gradient, which makes the fold harder to read. | Plain literal headlines from approved sources, same words as the nav (0.1 rules 1 and 2). |
+| 7 | S1 | Imagery, all folds | Banned stock throughout: classrooms (stage-4 capstone, about-academic library, live-online), seniors (course-3 walkers, course-6 smiling grandparents, moment-learning elderly woman with laptop, moment-picnic, opp-community exercise group), lab coats and microscopes (hero-evidence, course-1-lab, why-lab), office stock (opp-individuals, opp-organizations). Only the cell clips (hero-science, course-1-science) are on-concept. | Section 8: Artlist or shoot footage only, 2 to 3 clips per course. |
+| 8 | S1 | Premium footage | **Zero Artlist clips anywhere**, and exactly one clip per course (brief asks 2 to 3). 23 stock clips (about 27 MB of video files), all generic. | Section 8 table, verified by Perplexity. |
+| 9 | S1 | Certificate | The key element is **a text card with an icon**. No certificate artwork, no signatures (Nadav and the instructor), no seal, nothing at the level of IIBS, Rosen, Harvard Extension or MIT. The top-right half of the fold is empty. It sits about 68% down the page (after Faculty), which is acceptable placement, but it is not a showcase. | Section 11 spec, 3D reveal in fold 9. |
+| 10 | S1 | Faculty | One card for Nadav with a small, low-resolution headshot. No instructors, no Ariel, no films, although the 3 Dec shoot produced five cuts. Reads as a CV, not as prestige. | Section 7 fold 7: portraits that open films. |
+| 11 | S2 | Method | **No model.** "The role" is four flat cards (Assess, Plan, Support, Review). No 3D, no neon, no layers, no Evidence / Practice / Judgment framing. | Section 3. |
+| 12 | S2 | Claims | (a) Hero says "live online from Bar-Ilan University": the programme is issued through Bar-Ilan Akadima and Health 360 in partnership with eTeacher, and Bar-Ilan asked on 23 Nov for asynchronous sessions (4.3). (b) "First semester · February 2027", "Join the February 2027 semester", "Begin your path for February 2027" with no "subject to" (4.7). (c) "A university certificate" (the programme is an Akadima professional certificate, not a degree; wording must be the approved award name). (d) Hero H1 drops "Professional Certificate in" and changes "and" to "&", so the official name is never stated correctly in the hero. (e) The "30 live sessions of 90 minutes" stat is pending Bar-Ilan's revised layout. (f) Bar-Ilan logo is used without written approval (TO CONFIRM). (g) WhatsApp opens +1 202 949 4750, not the LLA number +1 201 502 3701 (section 14, item 3). | Section 5 and 16: only approved lines, "subject to" where required. |
+| 13 | S2 | Text volume | About **3,000 words** on the page; hero alone has 82 words (2 chips, a 41-word paragraph, 4 counters); the curriculum fold has 668 words, each course carries a paragraph, four pills and a statistic. | Whole page about 1,500 words; detail goes into drawers and the Journal. |
+| 14 | S2 | Look and feel | Looks like a template: every fold is the same recipe (eyebrow, big serif headline with gradient italics, paragraph on the right, glass cards); glass cards, gradient pills and chips, a stats-counter row, a marquee strip of course names, a purple-to-orange gradient CTA, alternating black and cream bands. No section rhythm, no depth, no real photography of people or place, no Bar-Ilan campus. | Section 0 standard: vary rhythm, 3D layering, restrained prestige palette. |
+| 15 | S2 | Missing folds | No Institutions band, no Zoom-class mockups, no "What you'll be able to do" fold, no faculty films, no 3D. The 13-fold order in section 7 is not followed. | Section 7. |
+| 16 | S2 | Mobile | Page is 31,281 px tall (about 37 screens); on first visit the cookie banner covers the bottom quarter of the first screen and the primary CTA; the floating WhatsApp circle and the sticky "Request info" bar overlap content (they cover the logos on the certificate fold); hero footage is an unreadable purple blur (S1 #1). No horizontal overflow (scrollWidth 390: pass). | Section 10.2 and the QA list. |
+| 17 | S3 | Links | Internal links and the 8 Journal pages return 200. One citation link, doi.org/10.1002/ejsp.674, returns 403 to bots (publisher block; open it in a browser before shipping). The count-up numbers on the certification conditions (85%, 70%, 75%) read as 83%, 68%, 73% while animating, which looks like a wrong figure in screenshots. | Verify every external link; no count-up on requirement figures. |
+| 18 | S3 | Journal | 8 articles exist, with source-backed text, but each uses the same stock imagery and sits as a text strip at the bottom of the page. | Section 10.4. |
+
+**The three questions Omri asked, answered:**
+- *"I don't even see any footage in the hero"*: rows 1, 3 and 4. It plays in a normal desktop Chrome but is hidden under the overlay, and does not load at all in reduced-motion or Data Saver mode or on the bare repo URL.
+- *"Headline folds unclear"*: row 6.
+- *"Lacks professional models and prestige, looks cheap"*: rows 9, 10, 11, 14 and 15.

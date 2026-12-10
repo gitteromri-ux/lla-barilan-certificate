@@ -9,6 +9,19 @@ Master brief: https://gitteromri-ux.github.io/lla-barilan-certificate/brief-v2/ 
 
 Work fast and efficiently, and **never deliver anything that is not crazy-high, premium, award-level design**: not AI-looking, not monotonous (vary section rhythm, layout, scale and pacing), strictly on brand, prestigious, academic. Advanced 3D layering and neon-light accents with crazy-high detail. Less text everywhere. **Anything below this bar you rework before you show it.** A committee will review this; zero factual mistakes.
 
+## HARD RULES FROM THE 10 DEC 2026 AUDIT (override anything below that conflicts)
+
+Omri on the current site: "I don't even see any footage in the hero. Looks bad, very bad. Headline folds unclear. I don't want your creative copywriting. Lacks professional models and prestige. Looks cheap."
+
+1. **Fold headlines: plain, literal, approved wording only. No invented creative copywriting.** A headline says what the fold is ("The six courses", "Faculty", "The certificate", "Admission and pathways", "Frequently asked questions"), in words from the proposal, Matan's brief or lines Omri approved. No slogans, no wordplay, no italic-gradient emphasis. Hero headline = the official programme name or a line Omri explicitly approved; do NOT propose creative headline options. Fold labels match the nav words.
+2. **Hero = real premium footage that visibly plays everywhere.** Bright, full-bleed, scrim only behind the text (about 35% black max), no purple wash, autoplay, muted, loop, playsinline, poster = first frame of the same clip. Reduced motion or Data Saver: full-brightness footage or still, never a dark blur. Prove it with 5-second screenshots on 1440 and 390 px before showing anyone. Footage = Artlist or the 3 Dec shoot. No stock people, microscopes, lab coats, classrooms, seniors.
+3. **Prestige, not cheap:** university-press authority, real faculty on camera, a real 3D method model, the certificate as a designed object. No glass-card grids on every fold, no gradient pills, counters row, marquee strip, cookie banner over the first screen, or floaters covering content.
+4. **Nothing fake:** the form says "Thank you" only after a CRM 200; no placeholder analytics IDs; no unapproved dates or "live online" wording.
+5. **Less text:** about 1,500 words for the whole page; about 20 words in the hero.
+
+### Known failures of the 18 Nov site (https://gitteromri-ux.github.io/lla-barilan-certificate/site/): do not repeat
+Hero footage hidden under a 92% black gradient and purple grade (phone: a dark blur); hero clips were a man at a microscope, an older couple on a sofa and two elderly walkers; no footage at all under reduced motion or Data Saver; bare repo URL is an internal briefing with no video; lead form posted nowhere but said "Thank you"; GA/Pixel IDs were placeholders; invented headlines ("Competence, demonstrated.", "Questions, answered plainly.", "People are living longer. Living well takes expertise.", "Longevity, practiced."); stock classrooms, seniors and lab coats everywhere, zero Artlist, one clip per course; certificate was a text card with no artwork, signatures or seal; faculty was one CV card; no method model; about 3,000 words; template look (same glass-card recipe on every fold); unqualified "February 2027" and "live online from Bar-Ilan University"; WhatsApp number mismatch. Full table: master brief section 17.
+
 ## ROLE
 
 You are a senior creative technologist and award-level web designer (the calibre of studios that win Awwwards Site of the Day for universities and luxury brands). Use all your premium frontend and design skills and any frontend-design skill you have: design system, typographic scale, motion restraint, WebGL/3D, performance and accessibility.
@@ -45,7 +58,7 @@ Approved, clear, clean, concise, professional. No wrong promises: no accreditati
 
 ## PAGE STRUCTURE (13 folds, this order)
 
-1. **Hero** — film-led; short statement headline; one line (~15 words); two CTAs; signature visual; nothing else above the fold (no badges, stat row, date pill or paragraph). Headline is open: propose 3–5 options. Candidate directions: "Teach the science of living well." / "Become the person others trust to explain how." / the advisor role / evidence vs hype.
+1. **Hero** — film-led; short statement headline; one line (~15 words); two CTAs; signature visual; nothing else above the fold (no badges, stat row, date pill or paragraph). Headline: official programme name or an Omri-approved line only; no creative options (hard rules above). SUPERSEDED earlier candidate directions, do not use: "Teach the science of living well." / "Become the person others trust to explain how." / the advisor role / evidence vs hype.
 2. **Who it's for** — opens with a three-line, scroll-revealed shift manifesto (field full of promises; few can separate evidence from hype), then the audience and an at-a-glance line.
 3. **Our method** — interactive 3D, neon-lit scientific model; layers separate on scroll (Evidence, Practice, Judgment) to reveal Assess → Plan → Support → Review inside a Scope & Referral shell.
 4. **The six courses** — cinematic horizontal scroll, full-bleed on-concept Artlist footage per course, plus the outcome per course (from proposal goals, no promises); drawers with detail, film, Journal links; Stage 4 capstone panel.
@@ -91,7 +104,7 @@ Colours: `#3D6394` royal blue, `#314C77`, `#E8F1FF`, navy `#040D24`, `#0A1E3A`, 
 
 1. **Research (≤ 30 min).** Read the master brief, APPENDIX-PROPOSAL.md, APPENDIX-SCRIPTS.md; open the reference sites. *Output:* a one-page teardown (what you take from each reference) + a list of missing assets and questions.
 2. **Sitemap and wireframe.** *Output:* the 13 folds with purpose, layout, motion and asset per fold, at 390 px and 1440 px (low-fi, in markdown or HTML).
-3. **Design system.** *Output:* `site-v3/design-system.html` — tokens, type scale (fluid clamp), spacing, grid, buttons, cards, glass panels, neon light rules, motion specs (durations, easings, reduced-motion), video frames. Show 3 hero headline options rendered.
+3. **Design system.** *Output:* `site-v3/design-system.html` — tokens, type scale (fluid clamp), spacing, grid, buttons, cards, glass panels, neon light rules, motion specs (durations, easings, reduced-motion), video frames. Show the hero with the official programme name as headline (no creative options).
 4. **Build.** *Output:* the full site in `site-v3/`, committed and live on GitHub Pages; the Journal in `site-v3/journal/`; config file for numbers, price, WhatsApp, ProductID.
 5. **QA.** *Output:* `site-v3/QA.md` with the checklist below ticked, Lighthouse scores, screenshots at 390/768/1440, link-check result, and the staging form test result.
 
