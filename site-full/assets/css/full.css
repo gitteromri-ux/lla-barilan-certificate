@@ -199,7 +199,7 @@ details.c summary .t{width:72px}details.c summary h4{font-size:18px}details.c su
 .logos{gap:24px}.logos img{height:40px}
 .phone{max-width:200px}
 }
-.plans{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:28px;border:1px solid rgba(255,255,255,.18)}
+.plans{display:grid;grid-template-columns:1fr;gap:0;margin-top:28px;border:1px solid rgba(255,255,255,.18)}
 .plan{padding:32px;border-right:1px solid rgba(255,255,255,.18)}.plan:last-child{border-right:0}
 .plan:first-child{border-top:3px solid var(--sky)}
 .plan h3{font-size:26px;margin-bottom:8px}
@@ -298,3 +298,29 @@ button.btn{font-family:inherit}
 .plan .price{font-size:40px;line-height:1.1;margin-bottom:4px}
 .plan .price2{font-family:Inter,sans-serif;font-size:16px;color:rgba(255,255,255,.85);margin-bottom:18px}
 @media (max-width:760px){.plan .price{font-size:32px}}
+/* v8: institutional methodology */
+.orbitwrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;margin:28px 0 12px}
+.stackwrap{position:relative;height:520px;perspective:1600px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.scene{position:relative;width:340px;height:340px;transform-style:preserve-3d;transform:rotateX(60deg) rotateZ(-34deg) translateZ(-110px);animation:sway 28s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotateX(60deg) rotateZ(-38deg) translateZ(-110px)}to{transform:rotateX(60deg) rotateZ(-30deg) translateZ(-110px)}}
+.pl{position:absolute;inset:0;transform:translateZ(var(--z));border:1px solid rgba(122,178,236,.5);background:linear-gradient(135deg,rgba(61,99,148,.28),rgba(10,30,58,.55));box-shadow:0 0 0 1px rgba(2,9,28,.6)}
+.pl b{position:absolute;left:14px;top:10px;font:500 13px Inter,sans-serif;letter-spacing:.2em;color:#BFD8F5}
+.pl i{position:absolute;width:9px;height:9px;margin:-4.5px;border:1px solid #E8F1FF;background:#02091C;border-radius:50%}
+.pl4{background:linear-gradient(135deg,rgba(0,110,255,.32),rgba(10,30,58,.6));border-color:rgba(190,216,245,.8)}
+.axis{position:absolute;left:50%;top:50%;width:1px;height:260px;background:linear-gradient(to top,rgba(122,178,236,0),rgba(190,216,245,.8));transform-origin:50% 100%;transform:translate(-50%,-100%) rotateX(-90deg)}
+.ringp{position:absolute;left:50%;top:50%;width:500px;height:500px;margin:-250px 0 0 -250px;transform:translateZ(111px)}
+.ringsvg{width:100%;height:100%;animation:spin 140s linear infinite;transform-origin:50% 50%}
+@keyframes spin{to{transform:rotate(360deg)}}
+.stages{list-style:none;border-top:1px solid rgba(255,255,255,.2)}
+.stages li{display:grid;grid-template-columns:70px 1fr;grid-template-rows:auto auto;column-gap:12px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.stages span{grid-row:1/3;font:500 12px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--sky);padding-top:4px}
+.stages b{font-family:IS,serif;font-weight:400;font-size:21px;line-height:1.25}
+.stages em{font-style:normal;font-size:14px;color:rgba(255,255,255,.7)}
+.stagenote{font-size:14px;color:rgba(255,255,255,.7);margin-top:16px}
+.frame{border-color:rgba(122,178,236,.6)}.frame b{color:var(--sky)}
+@media (prefers-reduced-motion:reduce){.scene,.ringsvg{animation:none}}
+@media (max-width:900px){.orbitwrap{grid-template-columns:1fr;gap:12px}}
+@media (max-width:760px){.stackwrap{height:340px}.scene{width:230px;height:230px;transform:rotateX(60deg) rotateZ(-34deg) translateZ(-70px) scale(.78)}.ringp{width:340px;height:340px;margin:-170px 0 0 -170px;transform:translateZ(75px)}.pl{--k:1}.axis{height:180px}.stages b{font-size:18px}.stages li{grid-template-columns:62px 1fr}}
+.plans{grid-template-columns:1fr;max-width:760px}
+.plan{border-right:0}
+.ringsvg{animation:none}
