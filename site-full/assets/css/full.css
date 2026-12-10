@@ -210,3 +210,25 @@ details.c summary .t{width:72px}details.c summary h4{font-size:18px}details.c su
 .mc{position:fixed;left:18px;bottom:18px;z-index:40;background:var(--navy);color:#fff;border:1px solid var(--sky);padding:11px 16px;font-size:14px;font-weight:600;text-decoration:none;border-radius:2px}
 .mc:hover{background:var(--blue)}
 @media (max-width:760px){.plans{grid-template-columns:1fr}.plan{border-right:0;border-bottom:1px solid rgba(255,255,255,.18);padding:24px}.mc{left:12px;bottom:12px;font-size:13px;padding:9px 12px}.wa{right:12px;bottom:12px}}
+.hero .issuer{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--sky);font-weight:600;margin-bottom:10px}
+h3.sub{font-size:26px;margin:40px 0 8px}
+.split.top{align-items:start;margin-top:24px}
+#tuition{background:var(--navy2)}
+.dark details.c,.dark details.c:last-of-type{border-color:rgba(255,255,255,.16)}
+.dark details.c summary .n,.dark details.c summary .pm{color:var(--sky)}
+.dark .cbody p,.dark .cbody ul{color:rgba(255,255,255,.85)}
+.dark .cbody h5{color:var(--sky)}
+.weights.onDark li{border-color:rgba(255,255,255,.16)}.weights.onDark b{color:var(--sky)}
+.orbitwrap{display:grid;grid-template-columns:1.4fr .8fr;gap:40px;align-items:center;margin:20px 0 8px}
+.orbit{width:100%;height:auto;max-height:560px;filter:drop-shadow(0 0 18px rgba(122,178,236,.25))}
+.legend{list-style:none;border-top:1px solid rgba(255,255,255,.18)}
+.legend li{display:grid;grid-template-columns:40px 1fr;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:15px}
+.legend b{font-weight:600}
+.facs{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:26px}
+.fac{position:relative;overflow:hidden;background:var(--navy)}
+.fac img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .6s}
+.fac:hover img{transform:scale(1.04)}
+.fac figcaption{position:absolute;inset:auto 0 0;padding:40px 14px 14px;background:linear-gradient(to top,rgba(2,9,28,.92),rgba(2,9,28,0));color:#fff;font-family:IS,serif;font-size:18px;line-height:1.2}
+.fac figcaption span{display:block;font-family:Inter,sans-serif;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--sky);margin-bottom:4px}
+@media (max-width:900px){.facs{grid-template-columns:repeat(2,1fr)}.orbitwrap{grid-template-columns:1fr}}
+@media (max-width:760px){h3.sub{font-size:21px}.hero .issuer{font-size:11px}}
