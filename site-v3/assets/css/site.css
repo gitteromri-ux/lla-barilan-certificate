@@ -149,22 +149,33 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 @media (max-width:1180px){.tick{right:auto;left:var(--pad);bottom:auto;top:64px;width:min(300px,calc(100% - 2*var(--pad)))}}
 
 /* review switch: review only, removed before go-live */
-.review{position:absolute;z-index:6;top:calc(var(--nav-h) + 12px);right:var(--pad);display:flex;align-items:center;gap:2px;padding:3px;background:#fff;border:1px solid var(--ink);font-size:12px;line-height:1;color:var(--ink)}
-.review span{padding:0 9px;font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
-.review button{padding:8px 10px;font-weight:600}
-.review button em{font-style:normal;font-weight:500}
-.review button.on{background:var(--navy);color:#fff}
+.review{position:absolute;z-index:6;top:calc(var(--nav-h) + 12px);right:var(--pad);display:flex;align-items:center;gap:4px;padding:4px;background:#fff;border:1px solid var(--ink);font-size:12.5px;line-height:1;color:var(--ink);box-shadow:0 10px 30px rgba(4,13,36,.22)}
+.review-tag{padding:0 10px;font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.review-tag i{font-style:normal;font-weight:500;letter-spacing:.04em;opacity:.7}
+.review-opts{display:flex;gap:2px}
+.review button{position:relative;padding:9px 11px;font-weight:700;white-space:nowrap}
+.review button em{font-style:normal;font-weight:500;opacity:.75}
+.review-opts button.on{background:var(--navy);color:#fff}
+.review-opts button::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:#6FA8FF}
+.review.auto .review-opts button.on::after{animation:rv-bar 8s linear forwards}
+@keyframes rv-bar{from{width:0}to{width:100%}}
+.review-play{min-width:58px;border-left:1px solid rgba(11,23,48,.25);font-weight:600}
 .no-review .review{display:none}
+.hero.swap .hv{animation:hv-in .5s ease both}
+@keyframes hv-in{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.hero.swap .hv{animation:none}}
+@media (max-width:1240px){.review button em{display:none}}
 
 @media (max-width:760px){
   .hero{height:auto;min-height:100svh}
   .hero-cta .btn{flex:1 1 100%}
   .hero .hero-credit{margin-top:20px;padding-top:12px;width:auto}
   .hero[data-hero=courses] .hero-copy::before{left:0;right:0;top:-30%;bottom:0;background:linear-gradient(180deg,rgba(4,13,36,0) 0%,rgba(4,13,36,.12) 18%,rgba(4,13,36,.3) 42%,rgba(4,13,36,.35) 100%)}
-  .review{left:var(--pad);right:var(--pad)}
-  .review span{flex:1;padding:0 6px}
-  .review button em{display:none}
-  .review button{padding:8px 13px}
+  .review{left:var(--pad);right:var(--pad);gap:2px;padding:3px;font-size:12px}
+  .review-tag{display:none}
+  .review-opts{flex:1}
+  .review-opts button{flex:1;padding:10px 0;text-align:center}
+  .review-play{min-width:0;padding:10px 9px;font-weight:600}
   /* 1 */
   .hv-nadav{background:linear-gradient(180deg,#2c313b 0%,#161c29 52%,#060e1f 100%)}
   .nadav-film{left:50%;height:62%;-webkit-mask-image:linear-gradient(180deg,#000 58%,transparent 100%);mask-image:linear-gradient(180deg,#000 58%,transparent 100%)}

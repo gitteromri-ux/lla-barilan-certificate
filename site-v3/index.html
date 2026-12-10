@@ -118,11 +118,14 @@
 
   <!-- REVIEW ONLY: remove before go-live -->
   <div class="review" role="group" aria-label="Review only: hero options">
-    <span>Review only · hero</span>
-    <button type="button" data-set="nadav">1 <em>Nadav and science</em></button>
-    <button type="button" data-set="live">2 <em>Live session</em></button>
-    <button type="button" data-set="science">3 <em>Science model</em></button>
-    <button type="button" data-set="courses">4 <em>Six courses</em></button>
+    <span class="review-tag">Review only <i class="js-rstate">· changes every 8 s</i></span>
+    <div class="review-opts">
+      <button type="button" data-set="nadav">Option 1 <em>Nadav and science</em></button>
+      <button type="button" data-set="live">Option 2 <em>Live session</em></button>
+      <button type="button" data-set="science">Option 3 <em>Science model</em></button>
+      <button type="button" data-set="courses">Option 4 <em>Six courses</em></button>
+    </div>
+    <button type="button" class="review-play js-rplay" aria-pressed="true">Pause</button>
   </div>
 </section>
 

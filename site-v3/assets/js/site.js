@@ -27,7 +27,7 @@
   function setHero(name) {
     if (!$('.hv-' + name)) name = 'nadav';
     heroEl.setAttribute('data-hero', name);
-    $$('.review button').forEach(function (b) { b.classList.toggle('on', b.dataset.set === name); });
+    $$('.review-opts button').forEach(function (b) { b.classList.toggle('on', b.dataset.set === name); });
     hvids.forEach(function (v) { if (!v.closest('.hv-' + name) && !v.paused) v.pause(); });
     activeVids().forEach(function (v) {
       if (!v.getAttribute('src')) {
@@ -37,9 +37,26 @@
       }
       if (!saveData) playV(v);
     });
+    heroEl.dispatchEvent(new CustomEvent('herochange'));
   }
-  $$('.review button').forEach(function (b) { b.addEventListener('click', function () { setHero(b.dataset.set); }); });
+  /* REVIEW ONLY: the one page alternates between the options; removed before go-live */
+  var ORDER = ['nadav', 'live', 'science', 'courses'], EVERY = 8000, rvTimer = null;
+  var rvBar = $('.review'), rvPlay = $('.js-rplay'), rvState = $('.js-rstate');
+  function nextHero() {
+    var i = ORDER.indexOf(heroEl.getAttribute('data-hero'));
+    heroEl.classList.add('swap'); setHero(ORDER[(i + 1) % ORDER.length]);
+  }
+  function setAuto(on) {
+    clearInterval(rvTimer); rvTimer = on ? setInterval(nextHero, EVERY) : null;
+    if (!rvBar) return;
+    rvBar.classList.toggle('auto', on);
+    rvPlay.textContent = on ? 'Pause' : 'Play'; rvPlay.setAttribute('aria-pressed', String(on));
+    rvState.textContent = on ? '· changes every 8 s' : '· paused';
+  }
+  $$('.review-opts button').forEach(function (b) { b.addEventListener('click', function () { setAuto(false); heroEl.classList.add('swap'); setHero(b.dataset.set); }); });
+  if (rvPlay) rvPlay.addEventListener('click', function () { var on = !rvTimer; if (on) nextHero(); setAuto(on); });
   setHero(qs.get('hero') || heroEl.getAttribute('data-hero'));
+  setAuto(!qs.has('hero') && !qs.has('clean'));
   if (!saveData) {
     var tryPlay = function () { activeVids().forEach(playV); };
     document.addEventListener('visibilitychange', function () { if (!document.hidden) tryPlay(); });
@@ -96,7 +113,7 @@
       requestAnimationFrame(loop);
     };
     draw(0);
-    if (reduce) { $$('.review button').forEach(function (b) { b.addEventListener('click', function () { draw(0); }); }); window.addEventListener('resize', function () { draw(0); }); }
+    if (reduce) { heroEl.addEventListener('herochange', function () { draw(0); }); window.addEventListener('resize', function () { draw(0); }); }
     else requestAnimationFrame(loop);
   }
 
