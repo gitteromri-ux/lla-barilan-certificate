@@ -187,11 +187,8 @@
   try {
     var q = new URLSearchParams(location.search);
     ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'gclid', 'fbclid', 'msclkid'].forEach(function (k) { if (q.get(k)) attr[k] = q.get(k); });
-    var saved = JSON.parse(sessionStorage.getItem('cert_attr') || '{}');
-    for (var k in saved) if (!(k in attr)) attr[k] = saved[k];
-    if (!attr.referrer) attr.referrer = document.referrer || '';
-    if (!attr.landing) attr.landing = location.href;
-    sessionStorage.setItem('cert_attr', JSON.stringify(attr));
+    attr.referrer = document.referrer || '';
+    attr.landing = location.href;
   } catch (e) {}
   function say(msg, cls) { status.textContent = msg; status.className = 'form-status ' + (cls || ''); }
   form.addEventListener('submit', function (e) {
