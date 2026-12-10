@@ -96,7 +96,7 @@
     clearTimeout(warm);
     if (nx && nx !== beats[cur]) warm = setTimeout(function () { poster(nx); if (playOK) { load(nx); nx.preload = 'auto'; } }, 2500);
     clearTimeout(timer);
-    if (playOK) timer = setTimeout(function () { show(cur + 1); }, BEAT);
+    if (playOK && beats.length > 1) timer = setTimeout(function () { show(cur + 1); }, BEAT);
   }
   if (beats.length) {
     doc.style.setProperty('--beat', (BEAT / 1000) + 's');

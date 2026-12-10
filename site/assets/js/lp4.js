@@ -27,3 +27,26 @@
     window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
   }
 })();
+/* lp5: layered methodology */
+(function () {
+  var b = document.querySelector('.build'); if (!b) return;
+  var pls = [].slice.call(b.querySelectorAll('.pl')), rows = [].slice.call(b.querySelectorAll('.blist li'));
+  var cur = -1, timer = null, user = false;
+  function set(k) {
+    cur = k; b.classList.toggle('has-on', k >= 0);
+    pls.forEach(function (p) { p.classList.toggle('on', +p.dataset.k === k); });
+    rows.forEach(function (r) { r.classList.toggle('on', +r.dataset.k === k); });
+  }
+  function start() { if (timer || user) return; timer = setInterval(function () { set((cur + 1) % 7); }, 2400); }
+  function stop() { clearInterval(timer); timer = null; }
+  function pick(e) { var t = e.target.closest('[data-k]'); if (!t) return; user = true; stop(); set(+t.dataset.k); }
+  b.addEventListener('mouseover', pick); b.addEventListener('click', pick); b.addEventListener('focusin', pick);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) { b.classList.add('in'); if (cur < 0) setTimeout(function () { if (!user) { set(0); start(); } }, 1700); else start(); }
+        else stop();
+      });
+    }, { threshold: 0.25 }).observe(b);
+  } else { b.classList.add('in'); set(0); }
+})();
