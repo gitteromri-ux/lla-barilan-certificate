@@ -13,7 +13,9 @@
    "audience": "Associate degree+, or 3+ years in medicine, nursing, PT, nutrition etc.",
    "promise": "Academic medical center provenance; full live attendance",
    "url": "https://dhwprograms.dukehealth.org/health-wellbeing-coach-training/apply-register-dhwct/",
-   "src2": "https://dhwprograms.dukehealth.org/ufaqs/what-is-the-cost-of-the-integrative-health-coach-professional-training/"
+   "src2": "https://dhwprograms.dukehealth.org/ufaqs/what-is-the-cost-of-the-integrative-health-coach-professional-training/",
+   "tier": "direct",
+   "direct_group": "University and medical-center programs"
   },
   {
    "cluster": "University / academic medical",
@@ -27,7 +29,9 @@
    "audience": "Professionals working as wellness coaches in diverse settings",
    "promise": "Mayo Clinic name; structured 12-week program",
    "url": "https://ce.mayo.edu/special-topics-in-health-care/content/health-and-wellness-coach-training-program-details",
-   "src2": "https://certification.ndceducation.mayo.edu/wellness-certification"
+   "src2": "https://certification.ndceducation.mayo.edu/wellness-certification",
+   "tier": "direct",
+   "direct_group": "University and medical-center programs"
   },
   {
    "cluster": "University / academic medical",
@@ -40,7 +44,9 @@
    "accreditation": "None stated (CEU-equivalent)",
    "audience": "General / professional learners",
    "promise": "Stanford-branded overview of demographic change and longevity",
-   "url": "https://online.stanford.edu/courses/sohs-xcl0001-foundations-longevity"
+   "url": "https://online.stanford.edu/courses/sohs-xcl0001-foundations-longevity",
+   "tier": "direct",
+   "direct_group": "University and medical-center programs"
   },
   {
    "cluster": "University / academic medical",
@@ -53,7 +59,9 @@
    "accreditation": "No academic credit",
    "audience": "Professionals and individuals",
    "promise": "Harvard Medical School brand; wellbeing and health span",
-   "url": "https://execonline.hms.harvard.edu/building-a-life-of-wellness"
+   "url": "https://execonline.hms.harvard.edu/building-a-life-of-wellness",
+   "tier": "direct",
+   "direct_group": "University and medical-center programs"
   },
   {
    "cluster": "University / academic medical",
@@ -67,7 +75,9 @@
    "audience": "Science learners; physicians (Longevity Medicine)",
    "promise": "Rigorous longevity science foundation; clinical translation for physicians",
    "url": "https://hsph.harvard.edu/ala/fundamentals-of-longevity-science/",
-   "src2": "https://hsph.harvard.edu/ala/longevity-medicine-from-science-to-clinical-practice/"
+   "src2": "https://hsph.harvard.edu/ala/longevity-medicine-from-science-to-clinical-practice/",
+   "tier": "direct",
+   "direct_group": "University and medical-center programs"
   },
   {
    "cluster": "NBHWC-route health coach schools",
@@ -80,7 +90,9 @@
    "accreditation": "NBHWC status of the practicum track: not verified here",
    "audience": "Career changers, wellness enthusiasts",
    "promise": "Largest-brand integrative nutrition and coaching program",
-   "url": "https://www.integrativenutrition.com/hubfs/Academic%20Catalog/IIN_Academic%20Catalog_V.13_3.2026.pdf"
+   "url": "https://www.integrativenutrition.com/hubfs/Academic%20Catalog/IIN_Academic%20Catalog_V.13_3.2026.pdf",
+   "tier": "other_market",
+   "direct_group": "Wider coach-training market (context only, not direct competitors)"
   },
   {
    "cluster": "NBHWC-route health coach schools",
@@ -94,7 +106,9 @@
    "audience": "Associate degree or 4,000 hours work experience",
    "promise": "'Gold standard', live faculty, 94% national exam pass rate (1,500 takers)",
    "url": "https://www.wellcoachesschool.com/january-module-1-9-week-class",
-   "src2": "https://www.wellcoachesschool.com/national-certification"
+   "src2": "https://www.wellcoachesschool.com/national-certification",
+   "tier": "other_market",
+   "direct_group": "Wider coach-training market (context only, not direct competitors)"
   },
   {
    "cluster": "NBHWC-route health coach schools",
@@ -107,7 +121,9 @@
    "accreditation": "NBHWC-approved",
    "audience": "Career changers and health professionals",
    "promise": "Functional-medicine framework; live labs",
-   "url": "https://learn.functionalmedicinecoaching.org/hubfs/FMCA_INFOPACKET.pdf"
+   "url": "https://learn.functionalmedicinecoaching.org/hubfs/FMCA_INFOPACKET.pdf",
+   "tier": "other_market",
+   "direct_group": "Wider coach-training market (context only, not direct competitors)"
   },
   {
    "cluster": "NBHWC-route health coach schools",
@@ -120,7 +136,9 @@
    "accreditation": "NBHWC-approved",
    "audience": "Fitness and wellness professionals",
    "promise": "Holistic, NBHWC-eligible at a lower price",
-   "url": "https://www.afpafitness.com/product/certified-master-health-and-wellness-coach/"
+   "url": "https://www.afpafitness.com/product/certified-master-health-and-wellness-coach/",
+   "tier": "other_market",
+   "direct_group": "Wider coach-training market (context only, not direct competitors)"
   },
   {
    "cluster": "NBHWC-route health coach schools",
@@ -134,7 +152,9 @@
    "audience": "Ancestral-health / primal lifestyle coaches",
    "promise": "Ancestral health plus business building",
    "url": "https://pickmycert.com/reviews/primal-health-coach-institute/",
-   "src2": "https://www.primalhealthcoach.com/pricing/"
+   "src2": "https://www.primalhealthcoach.com/pricing/",
+   "tier": "other_market",
+   "direct_group": "Wider coach-training market (context only, not direct competitors)"
   },
   {
    "cluster": "Fitness-industry certifiers",
@@ -148,7 +168,9 @@
    "audience": "Fitness pros with NCCA credential, related degree or 2 years' experience",
    "promise": "Claims ACE health coaches average $63,000/yr (ACE's own claim)",
    "url": "https://www.acefitness.org/get-certified/health-coach/",
-   "src2": "https://www.fitnessmentors.com/best-health-coaching-programs/"
+   "src2": "https://www.fitnessmentors.com/best-health-coaching-programs/",
+   "tier": "other_market",
+   "direct_group": "Wider coach-training market (context only, not direct competitors)"
   },
   {
    "cluster": "Fitness-industry certifiers",
@@ -161,7 +183,9 @@
    "accreditation": "Not NBHWC-approved (not stated)",
    "audience": "Personal trainers and fitness pros",
    "promise": "Whole-person wellness coaching across movement, nutrition, sleep, recovery",
-   "url": "https://www.nasm.org/products/certified-wellness-coach"
+   "url": "https://www.nasm.org/products/certified-wellness-coach",
+   "tier": "other_market",
+   "direct_group": "Wider coach-training market (context only, not direct competitors)"
   },
   {
    "cluster": "Fitness-industry certifiers",
@@ -175,7 +199,9 @@
    "audience": "Trainers and coaches; 175,000+ professionals trained (PN claim)",
    "promise": "'World's #1 nutrition certification'; GLP-1 coaching chapter",
    "url": "https://www.precisionnutrition.com/nutrition-certification-level-1-register-now",
-   "src2": "https://pickmycert.com/reviews/precision-nutrition/"
+   "src2": "https://pickmycert.com/reviews/precision-nutrition/",
+   "tier": "other_market",
+   "direct_group": "Wider coach-training market (context only, not direct competitors)"
   },
   {
    "cluster": "Fitness-industry certifiers",
@@ -188,7 +214,9 @@
    "accreditation": "Not stated",
    "audience": "Coaches and trainers",
    "promise": "Sleep, stress and recovery coaching tools",
-   "url": "https://www.precisionnutrition.com/nutrition-certification"
+   "url": "https://www.precisionnutrition.com/nutrition-certification",
+   "tier": "other_market",
+   "direct_group": "Wider coach-training market (context only, not direct competitors)"
   },
   {
    "cluster": "Low-cost longevity coach certificates",
@@ -201,7 +229,9 @@
    "accreditation": "AADP accredited",
    "audience": "Coaches helping adults 40+",
    "promise": "Healthy-aging habits incl. biohacking, sauna/cold, wearables",
-   "url": "https://spencerinstitute.com/certification-programs/longevity-coach-certification/"
+   "url": "https://spencerinstitute.com/certification-programs/longevity-coach-certification/",
+   "tier": "direct",
+   "direct_group": "Longevity-branded certifications"
   },
   {
    "cluster": "Low-cost longevity coach certificates",
@@ -214,7 +244,9 @@
    "accreditation": "Not captured",
    "audience": "Fitness and wellness coaches",
    "promise": "Lifespan protocols, biohacking, mitochondria, sauna/cold",
-   "url": "https://store.nestacertified.com/courses/1590185316.html"
+   "url": "https://store.nestacertified.com/courses/1590185316.html",
+   "tier": "direct",
+   "direct_group": "Longevity-branded certifications"
   },
   {
    "cluster": "Low-cost longevity coach certificates",
@@ -227,7 +259,9 @@
    "accreditation": "'Accredited' (body not stated)",
    "audience": "Aspiring coaches",
    "promise": "Cheap, fast, 'insurance eligible'",
-   "url": "https://efficientcoach.com/product/longevity-coach/"
+   "url": "https://efficientcoach.com/product/longevity-coach/",
+   "tier": "direct",
+   "direct_group": "Longevity-branded certifications"
   },
   {
    "cluster": "Longevity practitioner / clinical-adjacent",
@@ -241,7 +275,9 @@
    "audience": "Practitioners and coaches",
    "promise": "'Fastest growing sector'; turnkey programs, revenue and referrals",
    "url": "https://institute.docmelissa.com/courses/precision-longevity-coach-certification",
-   "src2": "https://humanlongevityinstitute.com/longevity-certification-course/"
+   "src2": "https://humanlongevityinstitute.com/longevity-certification-course/",
+   "tier": "direct",
+   "direct_group": "Longevity-branded certifications"
   },
   {
    "cluster": "Longevity practitioner / clinical-adjacent",
@@ -255,7 +291,9 @@
    "audience": "Physicians and licensed clinicians",
    "promise": "Clinical longevity medicine leadership",
    "url": "https://www.a4m.com/fellowship-in-longevity-medicine.html",
-   "src2": "https://www.a4m.com/board-certification-abaarm-and-abaahp.html"
+   "src2": "https://www.a4m.com/board-certification-abaarm-and-abaahp.html",
+   "tier": "direct",
+   "direct_group": "Longevity-branded certifications"
   },
   {
    "cluster": "Longevity practitioner / clinical-adjacent",
@@ -268,7 +306,9 @@
    "accreditation": "ACLM / ABLM",
    "audience": "Master's or doctorate in a health field only",
    "promise": "Evidence-based lifestyle medicine credential",
-   "url": "https://lifestylemedicine.org/certification/certification-for-professionals/"
+   "url": "https://lifestylemedicine.org/certification/certification-for-professionals/",
+   "tier": "other_market",
+   "direct_group": "Wider coach-training market (context only, not direct competitors)"
   },
   {
    "cluster": "Wellbeing / positive psychology",
@@ -281,7 +321,9 @@
    "accreditation": "ICF events listing",
    "audience": "Practitioners and coaches",
    "promise": "Applied science of whole-person wellbeing",
-   "url": "https://www.icf-events.org/education-events/certificate-in-wholebeing-positive-psychology/"
+   "url": "https://www.icf-events.org/education-events/certificate-in-wholebeing-positive-psychology/",
+   "tier": "other_market",
+   "direct_group": "Wider coach-training market (context only, not direct competitors)"
   },
   {
    "cluster": "Wellbeing / positive psychology",
@@ -294,7 +336,9 @@
    "accreditation": "NBHWC continuing-education approved",
    "audience": "Existing coaches",
    "promise": "Longevity add-on for practising coaches",
-   "url": "https://ellenkocher.podia.com/26bb8777-dc57-4181-8dae-d2976c8b3554"
+   "url": "https://ellenkocher.podia.com/26bb8777-dc57-4181-8dae-d2976c8b3554",
+   "tier": "other_market",
+   "direct_group": "Wider coach-training market (context only, not direct competitors)"
   }
  ]
 }

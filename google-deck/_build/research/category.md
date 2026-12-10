@@ -96,4 +96,8 @@ Threats
 - Not captured: prices for A4M, ACLM, NASM total and NESTA hours. The Wholebeing price is from 2023, and Dr. Sears (ranged $975–$3,875 in a 2024 Healthline review) was left out as too old.
 - Prices are offers on the check date and change often (PN moved from $549 to $599 in October and back to $549 in December).
 - Market-size reports use different definitions. Use them as context, not as the basis for the budget.
-- Search demand, CPC and competitor ad spend come only from the Semrush US pull (/workspace/semrush_pull). See the deck data slides.
+- Search demand, CPC and advertiser names on exact terms come only from the Semrush US pull (/workspace/semrush_pull). See the deck data slides.
+
+
+## Update 10 Dec 2026: direct vs other competitors
+Direct competitors (competitors.json, tier=direct): Duke, Mayo, Stanford, Harvard Medical School, Harvard T.H. Chan (in development), Spencer, NESTA, Human Longevity Institute (Precision Longevity Coach), Efficient Coach, A4M. The other 12 programs (IIN, Precision Nutrition, Wellcoaches, ACE, Health Coach Institute, FMCA and others) are wider-market context only. No competitor spend figures are used.

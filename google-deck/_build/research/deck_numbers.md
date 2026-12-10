@@ -1,4 +1,4 @@
-# Every number in the deck and its source (v2, built 10 Dec 2026)
+# Every number in the deck and its source (v3, built 10 Dec 2026, 39 slides)
 
 Semrush US database, pulled 10 Dec 2026, 11:06–11:13 Israel time (files in /workspace/semrush_pull)
 - Slide 2: 4,400 / 2,400 / 1,900 / 1,600 / 1,300 / 880 / 50 / 40 monthly searches, plus their CPC and KD. Source: keyword_overview_bulk_20_terms_US.csv. "520 a month across 18 longevity terms" is the sum of the KMT rows (computed).
@@ -16,23 +16,13 @@ Public sources
 - Slides 12–15 and 16: program prices, hours and claims. URLs per program in competitors.json.
 - Slide 17: 8%, 6%, 54%, 45% and 24% (NBHWC PDF); $3,395–$5,500 (Wellcoaches and Duke pages).
 
-## Update 10 Dec 2026, ~11:30 Israel time: competitor Google Ads data added (deck now 40 slides)
-Source: Semrush Advertising Research, US database, desktop, data date 9 Dec 2026 (/workspace/semrush_pull/ads/summary.csv, *_ads.csv, notes.md "Advertising Toolkit pull").
-- Slide 8 (new, "07 · Competitor Google Ads spend"): estimated monthly Google Ads spend and paid keyword counts.
-  - integrativenutrition.com $929, 16 keywords
-  - precisionnutrition.com $1.4K, 39
-  - wellcoachesschool.com $62, 5
-  - acefitness.org $711, 4
-  - nbhwc.org $0, 0 (no paid data)
-  - spencerinstitute.com $0, 0 (no paid data)
-  - healthcoachinstitute.com $155, 2
-  - functionalmedicinecoaching.org $3, 1
-  - mindbodygreen.com $1.9K, 11 (mostly supplement ads)
-  - lifestylemedicine.org $1.2K, 19 (mostly job-board ads)
-  - Core coach schools total $3,260/month = 929 + 1,400 + 711 + 155 + 62 + 3 (ESTIMATE, sum of Semrush estimates)
-  - "$6,000 would likely be the largest single bidder" is an ESTIMATE: $6,000 > $3,260; Semrush spend is estimated from paid clicks × CPC.
-- Slide 9 (new, "08 · Competitor ad messaging"): verbatim ad headlines and descriptions from the _ads.csv files (IIN, Health Coach Institute, ACE, Precision Nutrition, Wellcoaches). "..." marks text cut off in Semrush.
-- Slide 3 (data source): the line "Competitor paid spend and ad copies (Advertising Toolkit paywall)" is replaced with the Advertising Research source.
-- Slide 7 (competitors in search): the "not available" note is replaced with a pointer to slide 8.
-- Slide 40 (sources): added "Semrush Advertising Research (US desktop, data date 9 Dec 2026)".
-- Still not available: Google Keyword Planner (no Google Ads account); no ad data for the keyword "health coach certification" itself.
+## v3 changes, 10 Dec 2026 (39 slides)
+Removed: all competitor monthly Google Ads spend figures, the $3,260 total and the "largest single bidder" claim (slides 3, 7, 8 and sources). No competitor spend appears anywhere in the deck.
+Source for the advertiser data that remains: Semrush Advertising Research, US desktop, data date 9 Dec 2026 (/workspace/semrush_pull/ads/*_keywords.csv and *_ads.csv). Used only to show which advertisers appear on an exact term and their verbatim ad copy.
+- Slide 7 "Direct competitors": 10 programs from competitors.json (tier = direct): Duke, Mayo, Stanford, Harvard Medical School, Harvard T.H. Chan (in development), Spencer, NESTA, Efficient Coach, Human Longevity Institute, A4M. Prices as of 10 Dec 2026. Brand-search volume and CPC from the bulk CSV. spencerinstitute.com 572 organic visits a month, 0 paid keywords (competitor_domain_overview_US.csv).
+- Slide 8 "Cost per click, per search term (1/2)": top 15 terms by US volume across our 10 ad groups, plus "how to become a certified health coach" (210). Volume, CPC, KD from kmt_*_US.csv and the bulk CSV. n/a = Semrush shows no CPC. Advertiser column from ads/*_keywords.csv (only "how to become a certified health coach" has advertisers listed: IIN pos 1 and 5, Health Coach Institute pos 4).
+- Slide 9 "Cost per click, per search term (2/2)": the 18 longevity terms (520 US searches a month; weighted CPC $3.77 ESTIMATE = Σ(vol×CPC)/Σvol of terms with a CPC).
+- Slide 10 "Ads currently running on our search terms": verbatim ad copy of other advertisers (IIN, Health Coach Institute, ACE, Precision Nutrition, Wellcoaches). Labelled as not direct competitors.
+- Slides 15 and 16: 5 direct competitor cards each. Slide 17: price bands from competitors.json (direct only). Slide 18: positioning gaps (NBHWC 2025 survey: 8% nurses, 6% nutrition, 54% master's, 45% unhappy with pay, 24% of employers require a specific credential).
+- IIN, Precision Nutrition, Wellcoaches, ACE, Health Coach Institute and FMCA are no longer called competitors. They appear only as "other advertisers on these search terms" and as brand-name searches excluded in phase 2.
+- Ad slides 19-38: copy rewritten to approved terms only. Sources slide 39.
