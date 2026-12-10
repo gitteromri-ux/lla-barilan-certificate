@@ -579,3 +579,90 @@ main section[id],section[id]{scroll-margin-top:76px}
   .cred .logos{padding-top:12px}
   .fld{margin-bottom:8px}
 }
+
+/* round 3: colour per stage, tighter folds, one margin, readable hero */
+:root{--forest:#0F3D33;--teal-d:#0A4950;--clay:#B4502D;--clay-d:#8F3D20;--sand:#F4EADB;--blush:#FBF0E8;
+  --s1:#0D6E75;--s2:#2C7A4B;--s3:#BF5530;--s4:#9A6B12;--s1l:#6FD3D6;--s2l:#9AD68F;--s3l:#FFA583;--s4l:#F0C460;
+  --sec:clamp(48px,5.2vw,76px);--gut:max(var(--pad),calc((100vw - 1320px)/2 + var(--pad)))}
+.wrap,.hdr .bar{max-width:1320px}
+.head{margin-bottom:clamp(24px,2.8vw,40px)}
+h2{font-size:clamp(32px,3.9vw,54px)}
+.partner{padding:18px 0}
+.btn:not(.on-dark){background:var(--clay)}
+.btn:not(.on-dark):hover{background:var(--clay-d)}
+
+/* hero: same left edge as the page, text always readable */
+.v4-hero[data-hero] .v4-hero-copy{padding-left:var(--gut)}
+.v4-hero .v4-tick,.v4-hero .v4-review{right:var(--gut)}
+.v4-hero[data-hero=courses] .v4-hv-courses::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(4,13,36,.86) 0%,rgba(4,13,36,.7) 34%,rgba(4,13,36,.22) 66%,rgba(4,13,36,0) 100%),linear-gradient(0deg,rgba(4,13,36,.72) 0%,rgba(4,13,36,0) 52%)}
+.v4-hero[data-hero=courses] .v4-hero-copy::before{content:none}
+.v4-hero[data-hero=courses] h1+p{font-size:clamp(1.12rem,1.5vw,1.4rem);max-width:620px;line-height:1.45}
+
+/* who it's for: green panel */
+.aud{gap:clamp(28px,4vw,64px);align-items:stretch}
+.aud-l{background:var(--forest);color:#fff;padding:clamp(26px,3vw,44px);border-radius:4px;box-shadow:var(--sh-2);align-self:start}
+.aud-l .eyebrow{color:var(--s4l)}
+.aud-l h2{font-size:clamp(28px,2.9vw,40px);line-height:1.1}
+.aud-l .admit{border-left-color:var(--s4l);margin-top:24px}
+.aud-l .admit h3{color:#fff}
+.aud-l .admit p{color:#D3E4DB}
+.aud-l .btn{background:#fff;color:var(--forest);margin-top:24px}
+.aud-l .btn:hover{background:var(--s4l);color:var(--forest)}
+.aud-list li{padding:14px 0}
+.aud-list b{color:var(--s3)}
+
+/* what you'll learn */
+.goals li{padding:15px 0}
+.goals b{font-size:34px;color:var(--s3)}
+.goals li:nth-child(-n+5) b{color:var(--s1)}
+
+/* six courses: one colour per stage */
+#journey{background:var(--sand)}
+.ccard{--st:var(--s2);border-top:4px solid var(--st)}
+.cgrid>.ccard:nth-child(1){--st:var(--s1)}
+.cgrid>.ccard:nth-child(5),.cgrid>.ccard:nth-child(6){--st:var(--s3)}
+.cgrid>.ccard.s4{--st:var(--s4l)}
+.ccard .stg{color:var(--st)}
+.ccard .cgo svg{color:var(--st)}
+.s4 .stg{color:var(--s4l)}
+
+/* methodology: forest, stage colours on the path */
+#method{background:var(--forest)}
+#method .lede,#method .path p,#method .fine{color:#CFE0D6}
+#method .rows li{color:#E4EFE8}
+.path li{--st:var(--s1l)}
+.path li:nth-child(2){--st:var(--s2l)}
+.path li:nth-child(3){--st:var(--s3l)}
+.path li:nth-child(4){--st:var(--s4l)}
+.path li::before{background:var(--forest);border-color:var(--st)}
+.path li.on::before{background:var(--st);box-shadow:0 0 0 6px rgba(255,255,255,.1)}
+.path span{color:var(--st)}
+.path img{border-bottom:3px solid var(--st)}
+
+/* about us */
+#about{background:var(--blush)}
+#about .ticks li::before{border-color:var(--s3)}
+
+/* teachers: stage colour under each portrait */
+.tcard{--st:var(--s2l);border-bottom:4px solid var(--st)}
+.tgrid>.tcard:nth-child(1){--st:var(--s1l)}
+.tgrid>.tcard:nth-child(5){--st:var(--s3l)}
+.tcard b{color:var(--st)}
+
+/* register: teal */
+#register{background:var(--teal-d)}
+#register .reg-bg::after{background:linear-gradient(180deg,var(--teal-d) 0%,rgba(10,73,80,.55) 40%,var(--teal-d) 100%)}
+#register .eyebrow{color:var(--s4l)}
+
+@media (max-width:720px){
+  :root{--sec:44px}
+  .v4-hero[data-hero=courses] .v4-hv-courses::after{background:linear-gradient(0deg,rgba(4,13,36,.94) 0%,rgba(4,13,36,.82) 42%,rgba(4,13,36,.25) 74%,rgba(4,13,36,0) 100%)}
+  .v4-hero[data-hero=courses] h1+p{font-size:1.08rem}
+  .aud-l{padding:22px 20px}
+  .aud-l h2{font-size:27px}
+  .aud-list li{padding:11px 0}
+  .goals li{padding:11px 0}
+  .goals b{font-size:30px}
+  .ccard{border-top:0;border-left:4px solid var(--st)}
+  .ccard.s4{border-left:0;border-top:4px solid var(--st)}
+}
