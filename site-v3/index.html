@@ -181,27 +181,27 @@
       <h2>The six courses</h2>
     </header>
     <div class="cgrid">
-      <article class="ccard">
+      <article class="ccard" data-syl="1" role="button" tabindex="0" aria-label="Open the Course 1 syllabus">
         <video muted loop playsinline preload="none" poster="assets/video/c1b.jpg" data-src="assets/video/c1b.mp4"></video>
         <h3><small>Course 1</small>The Science of Longevity – What Actually Extends Life?</h3>
       </article>
-      <article class="ccard">
+      <article class="ccard" data-syl="2" role="button" tabindex="0" aria-label="Open the Course 2 syllabus">
         <video muted loop playsinline preload="none" poster="assets/video/c2.jpg" data-src="assets/video/c2.mp4"></video>
         <h3><small>Course 2</small>Food as Medicine – Nutrition for Lifelong Health</h3>
       </article>
-      <article class="ccard">
+      <article class="ccard" data-syl="3" role="button" tabindex="0" aria-label="Open the Course 3 syllabus">
         <video muted loop playsinline preload="none" poster="assets/video/c3.jpg" data-src="assets/video/c3.mp4"></video>
         <h3><small>Course 3</small>Habits That Shape Health – Behavior Change and Longevity</h3>
       </article>
-      <article class="ccard">
+      <article class="ccard" data-syl="4" role="button" tabindex="0" aria-label="Open the Course 4 syllabus">
         <video muted loop playsinline preload="none" poster="assets/video/c4c.jpg" data-src="assets/video/c4c.mp4"></video>
         <h3><small>Course 4</small>Sleep, Stress, and Healthy Aging</h3>
       </article>
-      <article class="ccard">
+      <article class="ccard" data-syl="5" role="button" tabindex="0" aria-label="Open the Course 5 syllabus">
         <video muted loop playsinline preload="none" poster="assets/video/c5.jpg" data-src="assets/video/c5.mp4"></video>
         <h3><small>Course 5</small>Purpose, Meaning, and Emotional Wellbeing</h3>
       </article>
-      <article class="ccard">
+      <article class="ccard" data-syl="6" role="button" tabindex="0" aria-label="Open the Course 6 syllabus">
         <video muted loop playsinline preload="none" poster="assets/video/c6.jpg" data-src="assets/video/c6.mp4"></video>
         <h3><small>Course 6</small>Social Connection and Longevity</h3>
       </article>
@@ -392,5 +392,36 @@
 <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="assets/js/config.js" defer></script>
 <script src="assets/js/site.js?v=1210e" defer></script>
+
+<!-- course syllabus popup -->
+<dialog id="sylDlg" class="syl-dlg"><button type="button" class="syl-x" aria-label="Close">×</button><h3 class="syl-h"></h3><div class="syl-b"></div><a class="btn syl-cta" href="#request">Request the program guide</a></dialog>
+<template id="syl-1"><p>Participants will examine the scientific foundations of longevity and healthy aging. The course will introduce major biological processes, population-level findings, risk and protective factors, and the distinction between established evidence and emerging or unsupported longevity claims.</p><h5>Topics</h5><ul><li>Major biological processes</li><li>Population-level findings</li><li>Risk and protective factors</li><li>The distinction between established evidence and emerging or unsupported longevity claims</li></ul><h5>What you'll learn</h5><p>Explain central biological, behavioral, emotional, and social factors associated with longevity and healthy aging, and distinguish between evidence-based longevity practices and claims that lack sufficient scientific support.</p><h5>Format</h5><p>4 live lessons × 90 min.</p></template><template id="syl-2"><p>Participants will explore the relationship between food, chronic disease prevention, functional health, and healthy aging. The course will emphasize evidence-based nutritional principles and their practical application in different personal, cultural, and socioeconomic contexts. The issue of health inequities in access to food and food culture will be central.</p><h5>Topics</h5><ul><li>The relationship between food, chronic disease prevention, functional health, and healthy aging</li><li>Evidence-based nutritional principles and their practical application in different personal, cultural, and socioeconomic contexts</li><li>Health inequities in access to food and food culture</li></ul><h5>What you'll learn</h5><p>Evaluate the relationships between nutrition and healthy aging, and apply evidence-based nutritional principles in different personal, cultural, and socioeconomic contexts.</p><h5>Format</h5><p>4 live lessons × 90 min.</p></template><template id="syl-3"><p>Participants will examine how habits are formed, maintained, and changed. They will learn practical behavior-change tools and consider how individual choices are shaped by family, community, environment, and wider social systems, including ingrained inequality in social structures.</p><h5>Topics</h5><ul><li>How habits are formed, maintained, and changed</li><li>Practical behavior-change tools</li><li>How individual choices are shaped by family, community, environment, and wider social systems, including ingrained inequality in social structures</li></ul><h5>What you'll learn</h5><p>Apply behavior-change and communication tools in individual or group settings.</p><h5>Format</h5><p>4 live lessons × 90 min.</p></template><template id="syl-4"><p>Participants will study the roles of sleep, stress, recovery, and physiological regulation in lifelong health. They will assess common barriers to healthy routines and develop realistic strategies for improving sleep and stress management.</p><h5>Topics</h5><ul><li>The roles of sleep, stress, recovery, and physiological regulation in lifelong health</li><li>Common barriers to healthy routines</li><li>Realistic strategies for improving sleep and stress management</li></ul><h5>What you'll learn</h5><p>Assess common barriers to healthy routines and develop realistic strategies for improving sleep and stress management.</p><h5>Format</h5><p>4 live lessons × 90 min.</p></template><template id="syl-5"><p>Participants will explore the relationship between emotional wellbeing, purpose, resilience, identity, life transitions, and healthy aging. The course will include reflective tools that can be applied personally or in professional and community settings.</p><h5>Topics</h5><ul><li>The relationship between emotional wellbeing, purpose, resilience, identity, life transitions, and healthy aging</li><li>Reflective tools that can be applied personally or in professional and community settings</li></ul><h5>What you'll learn</h5><p>Apply reflective tools personally or in professional and community settings.</p><h5>Format</h5><p>4 live lessons × 90 min.</p></template><template id="syl-6"><p>Participants will examine social connection as a central dimension of health and longevity. Topics will include loneliness, belonging, family and community relationships, social participation, and the development of supportive environments across the life course.</p><h5>Topics</h5><ul><li>Loneliness</li><li>Belonging</li><li>Family and community relationships</li><li>Social participation</li><li>The development of supportive environments across the life course</li></ul><h5>What you'll learn</h5><p>Examine social connection as a central dimension of health and longevity.</p><h5>Format</h5><p>4 live lessons × 90 min.</p></template><template id="sylt-1"><small>Course 1</small>The Science of Longevity – What Actually Extends Life?</template><template id="sylt-2"><small>Course 2</small>Food as Medicine – Nutrition for Lifelong Health</template><template id="sylt-3"><small>Course 3</small>Habits That Shape Health – Behavior Change and Longevity</template><template id="sylt-4"><small>Course 4</small>Sleep, Stress, and Healthy Aging</template><template id="sylt-5"><small>Course 5</small>Purpose, Meaning, and Emotional Wellbeing</template><template id="sylt-6"><small>Course 6</small>Social Connection and Longevity</template>
+<style>
+.ccard[data-syl]{cursor:pointer;position:relative;transition:transform .2s}
+.ccard[data-syl]:hover{transform:translateY(-4px)}
+.ccard[data-syl]::after{content:"View syllabus +";position:absolute;right:14px;top:14px;font:600 12px/1 Inter,sans-serif;color:#fff;background:rgba(10,31,68,.78);padding:8px 10px;border-radius:0;letter-spacing:.02em}
+.syl-dlg{max-width:720px;width:calc(100% - 32px);max-height:86vh;overflow:auto;border:0;border-radius:10px;padding:36px 34px 30px;background:#fff;color:#0a1f44;font-family:Inter,sans-serif;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.syl-dlg::backdrop{background:rgba(6,18,40,.6)}
+.syl-dlg[open]{animation:sylIn .18s ease-out}
+@keyframes sylIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.syl-h{font-size:24px;line-height:1.25;margin:0 0 16px;color:#0a1f44}
+.syl-h small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#1f5fbf;margin-bottom:6px}
+.syl-b p,.syl-b li{font-size:15px;line-height:1.6;color:#22324f}
+.syl-b h5{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#1f5fbf;margin:18px 0 6px}
+.syl-b ul{padding-left:18px;margin:0}
+.syl-x{position:absolute;right:14px;top:10px;border:0;background:none;font-size:30px;line-height:1;cursor:pointer;color:#0a1f44}
+.syl-cta{margin-top:22px}
+@media(max-width:600px){.syl-dlg{padding:30px 20px 24px}.syl-h{font-size:20px}}
+</style>
+<script>
+(function(){var d=document.getElementById('sylDlg');if(!d)return;
+function open(n){d.querySelector('.syl-h').innerHTML=document.getElementById('sylt-'+n).innerHTML;d.querySelector('.syl-b').innerHTML=document.getElementById('syl-'+n).innerHTML;d.showModal();d.scrollTop=0;}
+document.querySelectorAll('.ccard[data-syl]').forEach(function(c){c.addEventListener('click',function(){open(c.dataset.syl)});c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(c.dataset.syl)}});});
+d.querySelector('.syl-x').addEventListener('click',function(){d.close()});
+d.addEventListener('click',function(e){if(e.target===d)d.close()});
+d.querySelector('.syl-cta').addEventListener('click',function(){d.close()});
+})();
+</script>
+
 </body>
 </html>
