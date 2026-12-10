@@ -286,3 +286,6 @@ button.btn{font-family:inherit}
 #bar-ilan{background:var(--paper)}
 @media (max-width:900px){.lead-band{grid-template-columns:1fr}.lead-band .lb-pic{max-width:220px}.glance{grid-template-columns:1fr 1fr}}
 @media (max-width:760px){.enroll-console{left:.7rem;right:.7rem;bottom:.7rem;padding:.7rem .8rem;gap:.6rem}.enroll-console .ec-eyebrow{font-size:.7rem}.enroll-console .ec-title{font-size:.85rem}.enroll-console .ec-cta{padding:.55rem .85rem;font-size:.8rem}.wa{bottom:86px}.lockup img{height:44px}.hero .mf-tp{gap:8px 10px}.glance b{font-size:20px}}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(2,9,28,.55) 0%,rgba(2,9,28,.3) 45%,rgba(2,9,28,0) 75%)}
+.hero .issuer{text-shadow:0 1px 8px rgba(2,9,28,.8)}
+@media (max-width:760px){.hero:before{background:rgba(2,9,28,.35)}}
