@@ -23,6 +23,7 @@
 <link rel="stylesheet" href="assets/css/lp5.css?v=5">
 <link rel="stylesheet" href="assets/css/lp6.css?v=7">
 <link rel="stylesheet" href="assets/css/lp7.css?v=2">
+<link rel="stylesheet" href="assets/css/hero4.css?v=1">
 <script>
 (function(){var d=document.documentElement;d.className+=' js';if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){d.className+=' anim';setTimeout(function(){if(!window.__lp3ready)d.classList.remove('anim')},3500)}})();
 window.LLA_CONFIG = { ga4: 'G-XXXXXXXXXX', googleAds: 'AW-XXXXXXXXXX', metaPixel: 'XXXXXXXXXXXXXXX', crmEndpoint: '', whatsapp: '12029494750' };
@@ -60,16 +61,81 @@ gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_pe
 
 <main id="main">
 <!-- 1 HERO -->
-<section class="hero" id="top" aria-labelledby="hero-title">
-  <div class="reel" aria-hidden="true">
-    <video class="on" muted loop playsinline preload="metadata" poster="assets/video/hero-courses2.jpg" data-src="assets/video/hero-courses2.mp4" data-src-sm="assets/video/hero-courses2-m.mp4"></video>
+<section class="v4-hero" id="top" data-hero="courses" aria-labelledby="hero-title">
+
+  <!-- Option 1: Professor Davidovitch (3 Dec shoot) with the cell science film -->
+  <div class="v4-hv v4-hv-nadav" aria-hidden="true">
+    <video class="v4-nadav-film" muted loop playsinline preload="none" poster="assets/video/h4/hero-nadav.jpg" data-hsrc="assets/video/h4/hero-nadav.mp4"></video>
+    <video class="v4-sci-cells" muted loop playsinline preload="none" data-hsrc="assets/video/h4/c1b.mp4"></video>
   </div>
-  <div class="wrap">
-    <h1 id="hero-title">Professional Certificate in Longevity and Lifelong Wellbeing Advisory Practice</h1>
-    <p class="issuer">Issued through Bar-Ilan Akadima and Health 360, in partnership with eTeacher</p>
-    <p>A structured professional-training and certification program for professionals who want to expand their existing field of practice through a specialization in longevity and wellbeing.</p>
-    <div class="ctas"><button class="btn" type="button" data-open-form>Request program information</button><a class="btn ghost" href="#journey">Explore the six courses</a></div>
+
+  <!-- Option 2: live session mock-up -->
+  <div class="v4-hv v4-hv-live" aria-hidden="true">
+    <div class="v4-call-scene">
+      <figure class="v4-call">
+        <div class="v4-call-bar"><span class="v4-live-dot"></span>Live session<i>Illustrative</i></div>
+        <div class="v4-call-stage">
+          <div class="v4-call-screen">
+            <video class="js-montage" muted loop playsinline preload="none" poster="assets/video/h4/live-screen2.jpg" data-hsrc="assets/video/h4/live-screen2.mp4"></video>
+            <div class="v4-call-slide"><small class="js-cno">Course 1</small><span class="js-ctitle">The Science of Longevity – What Actually Extends Life?</span></div>
+          </div>
+          <div class="v4-call-side">
+            <div class="v4-tile v4-tile-inst"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="18" r="9"/><path d="M6 46c1-11 8-17 18-17s17 6 18 17z"/></svg><span>Instructor, eTeacher team</span></div>
+            <div class="v4-tile"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="18" r="9"/><path d="M6 46c1-11 8-17 18-17s17 6 18 17z"/></svg></div><div class="v4-tile"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="18" r="9"/><path d="M6 46c1-11 8-17 18-17s17 6 18 17z"/></svg></div><div class="v4-tile"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="18" r="9"/><path d="M6 46c1-11 8-17 18-17s17 6 18 17z"/></svg></div>
+          </div>
+        </div>
+        <div class="v4-call-tools"><i class="v4-t-mic"></i><i class="v4-t-cam"></i><i class="v4-t-ppl"></i><i class="v4-t-chat"></i><i class="v4-t-share"></i><b></b></div>
+      </figure>
+      <figure class="v4-phone">
+        <div class="v4-phone-screen">
+          <video muted loop playsinline preload="none" poster="assets/video/h4/live-phone2.jpg" data-hsrc="assets/video/h4/live-phone2.mp4"></video>
+          <div class="v4-phone-top"><span class="v4-live-dot"></span>Live session</div>
+          <div class="v4-phone-tiles"><div class="v4-tile"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="18" r="9"/><path d="M6 46c1-11 8-17 18-17s17 6 18 17z"/></svg></div><div class="v4-tile"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="18" r="9"/><path d="M6 46c1-11 8-17 18-17s17 6 18 17z"/></svg></div></div>
+        </div>
+      </figure>
+    </div>
+    <p class="v4-call-note">Illustrative view of a live session</p>
+  </div>
+
+  <!-- Option 3: scientific model of the program (six courses around a living cell) -->
+  <div class="v4-hv v4-hv-science" aria-hidden="true">
+    <div class="v4-sci" id="v4sci">
+      <svg class="v4-sci-rings v4-sci-back" viewBox="-100 -100 200 200"></svg>
+      <div class="v4-sci-disc"></div>
+      <div class="v4-sci-core"><video muted loop playsinline preload="none" poster="assets/video/h4/sci-cell2.jpg" data-hsrc="assets/video/h4/sci-cell2.mp4"></video></div>
+      <svg class="v4-sci-rings v4-sci-front" viewBox="-100 -100 200 200"></svg>
+      <div class="v4-sci-nodes"></div>
+    </div>
+  </div>
+
+  <!-- Option 4: one clip per course, with the course named on screen -->
+  <div class="v4-hv v4-hv-courses" aria-hidden="true">
+    <video class="js-montage" muted loop playsinline preload="none" poster="assets/video/h4/hero-courses2.jpg" data-hsrc="assets/video/h4/hero-courses2.mp4" data-hsrc-m="assets/video/h4/hero-courses2-m.mp4" data-poster-m="assets/video/h4/hero-courses2-m.jpg"></video>
+    <div class="v4-tick"><small class="js-cno">Course 1</small><span class="js-ctitle">The Science of Longevity – What Actually Extends Life?</span><div class="v4-tick-bars"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div></div>
+  </div>
+
+  <div class="v4-hero-copy">
+    <h1 id="hero-title">Become a longevity advisor.</h1>
+    <p>Professional training in longevity and wellbeing. Six courses, live online, 30 weeks.</p>
+    <p class="v4-hero-price"><b>From $699</b> / month</p>
+    <div class="v4-hero-cta">
+      <button class="v4-btn v4-btn-light" type="button" data-open-form>Request program information</button>
+      <a class="v4-btn v4-btn-ghost" href="#journey">See the six courses</a>
+    </div>
     <div class="mf-tp" role="img" aria-label="Rated 4.6 out of 5 on Trustpilot, based on 600+ reviews"><span class="mf-tp-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00B67A" d="M12 1.5l2.9 8.2H24l-7.1 5.2 2.7 8.6L12 18.3l-7.6 5.2 2.7-8.6L0 9.7h9.1z"/></svg><b>Trustpilot</b></span><span class="mf-tp-stars"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 3.6l2.3 6.1h6.4l-5.1 3.9 1.9 6.3L12 16l-5.5 3.9 1.9-6.3-5.1-3.9h6.4z"/></svg></i><i><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 3.6l2.3 6.1h6.4l-5.1 3.9 1.9 6.3L12 16l-5.5 3.9 1.9-6.3-5.1-3.9h6.4z"/></svg></i><i><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 3.6l2.3 6.1h6.4l-5.1 3.9 1.9 6.3L12 16l-5.5 3.9 1.9-6.3-5.1-3.9h6.4z"/></svg></i><i><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 3.6l2.3 6.1h6.4l-5.1 3.9 1.9 6.3L12 16l-5.5 3.9 1.9-6.3-5.1-3.9h6.4z"/></svg></i><i class="mf-tp-half"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 3.6l2.3 6.1h6.4l-5.1 3.9 1.9 6.3L12 16l-5.5 3.9 1.9-6.3-5.1-3.9h6.4z"/></svg></i></span><span class="mf-tp-score"><b>4.6</b><em>|</em>600+&nbsp;reviews</span></div>
+    <p class="v4-hero-credit">Professor Nadav Davidovitch, Health 360 Center, <span style="white-space:nowrap">Bar-Ilan University</span></p>
+  </div>
+
+  <!-- REVIEW ONLY: remove before go-live -->
+  <div class="v4-review" role="group" aria-label="Review only: hero options">
+    <span class="v4-review-tag">Review only <i class="js-rstate">· click an option</i></span>
+    <div class="v4-review-opts">
+      <button type="button" data-set="nadav">Option 1 <em>Nadav and science</em></button>
+      <button type="button" data-set="live">Option 2 <em>Live session</em></button>
+      <button type="button" data-set="science">Option 3 <em>Science model</em></button>
+      <button type="button" data-set="courses">Option 4 <em>Six courses</em></button>
+    </div>
+    <button type="button" class="v4-review-play js-rplay" aria-pressed="false">Play</button>
   </div>
 </section>
 
@@ -551,8 +617,9 @@ gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_pe
 <script src="assets/vendor/gsap.min.js" defer></script>
 <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="assets/vendor/lenis.min.js" defer></script>
-<script src="assets/js/lp3.js?v=5" defer></script>
+<script src="assets/js/lp3.js?v=6" defer></script>
 <script src="assets/js/lp4.js?v=5" defer></script>
 <script src="assets/js/lp7.js?v=2" defer></script>
+<script src="assets/js/hero4.js?v=1" defer></script>
 </body>
 </html>

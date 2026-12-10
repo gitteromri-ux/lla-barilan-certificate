@@ -56,7 +56,7 @@
   });
 
   /* ---------- Header, menu, floating ---------- */
-  var hdr = $('.hdr'), hero = $('.hero'), mcta = $('.mcta'), wa = $('.wa'), formSec = document.getElementById('register');
+  var hdr = $('.hdr'), hero = $('.hero') || $('.v4-hero'), mcta = $('.mcta'), wa = $('.wa'), formSec = document.getElementById('register');
   function onScroll() {
     var y = window.scrollY || 0;
     if (hdr) hdr.classList.toggle('on', y > 30);
