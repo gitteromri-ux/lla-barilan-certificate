@@ -1,4 +1,4 @@
-/* Hero with four review options, ported from site-v3 */
+/* Hero with five review options, ported from site-v3 */
 (function () {
   'use strict';
   var $ = function (s, r) { return (r || document).querySelector(s); };
@@ -31,7 +31,7 @@
     });
     heroEl.dispatchEvent(new CustomEvent('herochange'));
   }
-  var ORDER = ['nadav', 'live', 'science', 'courses'], EVERY = 8000, rvTimer = null;
+  var ORDER = ['nadav', 'live', 'science', 'courses', 'cert'], EVERY = 8000, rvTimer = null;
   var rvBar = $('.v4-review', heroEl), rvPlay = $('.js-rplay', heroEl), rvState = $('.js-rstate', heroEl);
   function nextHero() {
     var i = ORDER.indexOf(heroEl.getAttribute('data-hero'));

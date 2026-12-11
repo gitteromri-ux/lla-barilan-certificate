@@ -768,3 +768,47 @@ h2{font-size:clamp(32px,3.9vw,54px)}
   .plan3 .per{font-size:16.5px}
   .plan3 .ticks li{font-size:16.5px;line-height:1.4}
 }
+
+/* round 10: Hero 5, the certificate on brand navy */
+.v4-hero[data-hero=cert] .v4-hv-cert{display:block}
+.v4-hv-cert{background:radial-gradient(46% 60% at 72% 48%,rgba(150,200,255,.34) 0%,rgba(150,200,255,0) 70%),radial-gradient(70% 80% at 72% 46%,#143C82 0%,#0B2658 34%,#061737 60%,#040D24 86%)}
+.v4-cert{position:absolute;right:max(var(--gut),5vw);top:50%;transform:translateY(-50%) rotate(-1.5deg);width:min(500px,37vw);padding:44px 44px 36px;background:linear-gradient(180deg,#fff 0%,#F3F7FD 100%);color:var(--ink);border-radius:4px;box-shadow:0 0 0 1px rgba(255,255,255,.5),0 0 90px rgba(130,185,255,.5),0 60px 110px -40px rgba(0,0,0,.85)}
+.v4-cert::before{content:"";position:absolute;inset:12px;border:1px solid #B9C7DC;border-radius:2px;pointer-events:none}
+.v4-cert .k{display:block;font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--royal)}
+.v4-cert strong{display:block;margin-top:12px;font-family:var(--serif);font-weight:400;font-size:clamp(26px,2.5vw,36px);line-height:1.1;color:var(--ink)}
+.v4-hero .v4-cert p{margin-top:16px;max-width:none;font-size:15px;font-weight:400;line-height:1.5;color:var(--ink-2);text-shadow:none}
+.v4-hero .v4-cert .des{padding-top:16px;border-top:1px solid rgba(11,23,48,.14)}
+.v4-cert .des b{display:block;margin-top:4px;font-family:var(--serif);font-weight:400;font-size:23px;line-height:1.2;color:var(--deep)}
+.v4-cert .logos{display:flex;align-items:center;gap:18px;margin-top:24px}
+.v4-cert .logos img{height:34px;width:auto}
+.v4-cert .logos img.biu{height:42px}
+.v4-cert .logos i{width:1px;height:28px;background:rgba(11,23,48,.18)}
+@media (min-width:761px){
+  .v4-hero[data-hero=cert]{align-items:center}
+  .v4-hero[data-hero=cert] .v4-hero-copy{max-width:min(680px,50vw);padding-top:0;padding-bottom:0;padding-right:0}
+  .v4-hero[data-hero=cert] h1{font-size:clamp(2.1rem,3.75vw,3.7rem)}
+}
+@media (max-width:760px){
+  .v4-hv-cert{background:radial-gradient(90% 40% at 50% 26%,rgba(150,200,255,.34) 0%,rgba(150,200,255,0) 70%),linear-gradient(180deg,#123A7C 0%,#0A2354 38%,#040D24 78%)}
+  .v4-cert{left:var(--pad);right:var(--pad);top:60px;width:auto;transform:none;padding:20px 22px 18px}
+  .no-v4-review .v4-cert{top:22px}
+  .v4-cert::before{inset:7px}
+  .v4-cert .k{font-size:10.5px;letter-spacing:.1em;white-space:nowrap}
+  .v4-cert strong{font-size:21px;margin-top:8px}
+  .v4-hero .v4-cert .iss{display:none}
+  .v4-hero .v4-cert .des{margin-top:12px;padding-top:12px;font-size:14px}
+  .v4-cert .des b{font-size:18px}
+  .v4-cert .logos{margin-top:12px}
+  .v4-cert .logos img{height:24px}
+  .v4-cert .logos img.biu{height:30px}
+  .v4-hero[data-hero=cert] .v4-hero-copy{padding-top:338px}
+  .no-v4-review .v4-hero[data-hero=cert] .v4-hero-copy{padding-top:300px}
+}
+
+/* round 10: phone, Who it's for list swipes sideways */
+@media (max-width:820px){
+  .aud-list{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:18px calc(var(--pad) * -1) 0;padding:4px var(--pad) 14px;scroll-padding-left:var(--pad);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .aud-list::-webkit-scrollbar{display:none}
+  .aud-list li,.aud-list li:last-child{flex:0 0 68%;scroll-snap-align:start;display:block;padding:16px 16px 18px;border:0;border-top:3px solid var(--royal);border-radius:4px;background:#fff;box-shadow:var(--sh);font-size:17px;line-height:1.4;opacity:1!important;transform:none!important}
+  .aud-list li b{display:block;margin-bottom:8px}
+}
