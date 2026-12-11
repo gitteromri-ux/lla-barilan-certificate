@@ -672,3 +672,50 @@ h2{font-size:clamp(32px,3.9vw,54px)}
   .tot{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:0;padding-top:16px}
   .tot dt{font-size:28px}
 }
+
+/* round 5: three vertical plans, side by side */
+.plans3{display:grid;grid-template-columns:1.12fr 1fr 1fr;gap:22px;align-items:stretch}
+.plan3{display:flex;flex-direction:column;align-items:flex-start;background:#fff;color:var(--ink);border-radius:4px;padding:clamp(22px,2.3vw,34px);box-shadow:0 40px 80px -40px rgba(0,0,0,.7);border-top:5px solid var(--royal)}
+.plan3.feat{background:var(--paper);border-top-color:var(--clay)}
+.plan3 .badge{color:var(--royal)}
+.plan3.feat .badge{color:var(--clay)}
+.plan3 h3{margin-top:8px;font-size:clamp(24px,2.1vw,30px)}
+.plan3 .amt{margin-top:16px;min-height:78px;align-items:flex-end}
+.plan3 .amt b{font-size:clamp(64px,5.6vw,86px)}
+.plan3 .amt.sm b{font-size:clamp(38px,3.4vw,50px);line-height:1}
+.plan3 .per{margin-top:12px;min-height:26px}
+.plan3 .btn{margin-top:18px;width:100%}
+.plan3 .btn.ink{background:var(--deep)}
+.plan3 .btn.ink:hover{background:var(--royal)}
+.plan3 .wyg{margin:24px 0 2px}
+.plan3 .ticks{width:100%}
+.plan3 .ticks li{font-size:15.5px;line-height:1.45;border-top:1px solid var(--line);padding-top:11px;padding-bottom:11px}
+.plan3 .ticks li::before{top:19px}
+@media (max-width:1024px){.plans3{grid-template-columns:1fr;gap:14px}.plan3 .amt{min-height:0}}
+@media (max-width:720px){
+  .plan3{padding:18px}
+  .plan3 h3{font-size:23px}
+  .plan3 .amt{margin-top:10px}
+  .plan3 .amt b{font-size:60px}
+  .plan3 .amt.sm b{font-size:34px}
+  .plan3 .per{margin-top:8px;min-height:0}
+  .plan3 .btn{margin-top:14px}
+  .plan3 .wyg{margin-top:16px}
+  .plan3 .ticks li{padding-top:7px;padding-bottom:7px;font-size:15px;line-height:1.38}
+  .plan3 .ticks li::before{top:14px}
+}
+
+/* round 6: the full pathway is the leading, coloured plan */
+.plan3.feat{background:linear-gradient(165deg,#BF5731 0%,#96401F 100%);color:#fff;border-top-color:var(--s4l);box-shadow:0 50px 90px -36px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.14)}
+.plan3.feat .badge{color:#fff;background:rgba(255,255,255,.18);padding:6px 10px;border-radius:2px}
+.plan3.feat h3{margin-top:14px}
+.plan3.feat .amt{color:#FFE7DA}
+.plan3.feat .amt b{color:#fff}
+.plan3.feat .per{color:#FFE7DA}
+.plan3.feat .per i{background:#fff}
+.plan3.feat .btn{background:#fff;color:#7E3418;min-height:58px;font-size:17px}
+.plan3.feat .btn:hover{background:var(--s4l);color:#5E2610}
+.plan3.feat .wyg{color:#FFD9A8}
+.plan3.feat .ticks li{border-top-color:rgba(255,255,255,.3);color:#fff}
+.plan3.feat .ticks li::before{border-color:#fff}
+@media (min-width:1025px){.plan3.feat{margin:-16px 0}.plans3{padding:16px 0}}
