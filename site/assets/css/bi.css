@@ -666,3 +666,9 @@ h2{font-size:clamp(32px,3.9vw,54px)}
   .ccard{border-top:0;border-left:4px solid var(--st)}
   .ccard.s4{border-left:0;border-top:4px solid var(--st)}
 }
+
+/* round 4: pricing fold, six bullets, key numbers visible on phone */
+@media (max-width:720px){
+  .tot{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:0;padding-top:16px}
+  .tot dt{font-size:28px}
+}
