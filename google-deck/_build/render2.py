@@ -233,27 +233,28 @@ def S_sources():
     return page('Sources and next steps',f'''<div class="grid" style="grid-template-columns:1.3fr 1fr;margin-top:16px"><div class="card"><div class="lab">Sources</div><ul style="font-size:13px">{"".join(f"<li>{x}</li>" for x in s)}</ul></div>
 <div class="card"><div class="lab">Before launch</div><ul style="font-size:14.5px"><li>Real landing page URL. The display URL is a placeholder</li><li>Bar-Ilan and eTeacher sign-off on the name, issuer line and designation</li><li>Re-check CPCs in Keyword Planner once a Google Ads account exists</li><li>Replace the 3–6% assumption with real rates after 30 days</li></ul></div></div>
 <div class="sub" style="font-size:13px;margin-top:14px">Ads: headlines ≤ 30 characters, descriptions ≤ 90. Only the approved program name, issuer line and proposed designation are used. No price, dates or health promises. The designation is proposed and subject to final institutional approval. Search results shown under the ads are illustrative.</div>''')
+exec(open('area2.py').read())
 TPL='file:///workspace/gdeck/src/slide-builder/template.html'
-OUT='/workspace/gdeck/site2/slides'; os.makedirs(OUT,exist_ok=True)
+OUT='/workspace/gdeck-twoarea/out1'; os.makedirs(OUT,exist_ok=True)
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome'); ctx=b.new_context(viewport=dict(width=1440,height=810),device_scale_factor=2); pg=ctx.new_page()
     pg.goto(TPL); pg.add_style_tag(content='.stats{visibility:hidden}')
     ads=[]
     for g in G:
         for mode in ['desktop','mobile']:
-            open(f'/tmp/audit/ad_{g["n"]}_{mode}.json','w').write(json.dumps(ad(g,mode))) if (os.makedirs('/tmp/audit',exist_ok=True) or True) else 0
+            open(f'/tmp/g3audit/ad_{g["n"]}_{mode}.json','w').write(json.dumps(ad(g,mode))) if (os.makedirs('/tmp/g3audit',exist_ok=True) or True) else 0
             pg.evaluate('d=>{window.__SLIDE__=d;window.__renderSlide();}',ad(g,mode)); pg.wait_for_timeout(80)
             if mode=='mobile':
                 pg.evaluate('h=>{const m=document.querySelector(".meta-panel");m.insertAdjacentHTML("beforeend",h)}',mobile_meta_extra(g))
-            f=f'/tmp/g2_ad_{g["n"]}_{mode}.png'; pg.screenshot(path=f,clip=dict(x=0,y=0,width=1440,height=810)); ads.append(f)
+            f=f'/tmp/g3_ad_{g["n"]}_{mode}.png'; pg.screenshot(path=f,clip=dict(x=0,y=0,width=1440,height=810)); ads.append(f)
     chunks=[comps[i:i+6] for i in range(0,len(comps),6)]
     DA=[p for p in DIRECT if p['direct_group'].startswith('University')]; DB=[p for p in DIRECT if p['direct_group'].startswith('Longevity')]
-    strat=[S_title('file:///tmp/g2_ad_01_desktop.png'),S_insight(),S_data(),S_audience(),S_universe(),S_longevity(),S_direct(),S_cpc1(),S_cpc2(),S_admsg(),S_structure(),S_budget(),S_neg(),S_market(),S_dcards(DA,'University and medical-center programs','Category research'),S_dcards(DB,'Longevity-branded certifications','Category research'),S_bands(),S_gaps()]
+    strat=[S_title('file:///tmp/g3_ad_01_desktop.png'),S_insight(),S_two(),S_data(),S_audience(),S_universe(),S_longevity(),S_direct(),S_cpc1(),S_cpc2(),S_admsg(),S_structure(),S_budget(),S_neg(),S_market(),S_dcards(DA,'University and medical-center programs','Category research'),S_dcards(DB,'Longevity-branded certifications','Category research'),S_bands(),S_gaps(),S_a2_demand(),S_a2_price(),S_a2_groups()]; strat=[renum(h) for h in strat]
     allp=[]
     for i,h in enumerate(strat+['ADS',S_sources()]):
         if h=='ADS': allp+=ads; continue
-        os.makedirs('/tmp/audit',exist_ok=True); open(f'/tmp/audit/s_{i:02d}.html','w').write(h); open('/tmp/g2_s.html','w').write(h); pg.goto('file:///tmp/g2_s.html'); pg.wait_for_timeout(120)
-        f=f'/tmp/g2_st_{i}.png'; pg.screenshot(path=f); allp.append(f)
+        os.makedirs('/tmp/g3audit',exist_ok=True); open(f'/tmp/g3audit/s_{i:02d}.html','w').write(h); open('/tmp/g3_s.html','w').write(h); pg.goto('file:///tmp/g3_s.html'); pg.wait_for_timeout(120)
+        f=f'/tmp/g3_st_{i}.png'; pg.screenshot(path=f); allp.append(f)
     for f in os.listdir(OUT): os.remove(os.path.join(OUT,f))
     for i,f in enumerate(allp,1): shutil.copy(f,f'{OUT}/slide-{i:02d}.png')
     print('slides',len(allp)); b.close()

@@ -26,3 +26,14 @@ Source for the advertiser data that remains: Semrush Advertising Research, US de
 - Slides 15 and 16: 5 direct competitor cards each. Slide 17: price bands from competitors.json (direct only). Slide 18: positioning gaps (NBHWC 2025 survey: 8% nurses, 6% nutrition, 54% master's, 45% unhappy with pay, 24% of employers require a specific credential).
 - IIN, Precision Nutrition, Wellcoaches, ACE, Health Coach Institute and FMCA are no longer called competitors. They appear only as "other advertisers on these search terms" and as brand-name searches excluded in phase 2.
 - Ad slides 19-38: copy rewritten to approved terms only. Sources slide 39.
+
+## v4 changes, 11 Dec 2026 (43 slides): two strategy areas
+Build: _build/render2.py + _build/area2.py (area2.py overrides S_title, S_insight, S_data, S_structure, S_sources and adds S_two, S_a2_demand, S_a2_price, S_a2_groups; kickers renumbered by renum()).
+- Slide 2 "01 · The key finding": same bars and numbers; strategy line split into Area 1 (primary scale engine) and Area 2 (direct category capture).
+- Slide 3 "02 · Two winning strategy areas" (new): Area 1 = ad groups 01–07, 09, 10: 25,460 searches (= 25,980 − 520, computed), weighted CPC $6.56 ESTIMATE. Area 2 measured = ad group 08 (520) + 90 longevity-course searches = 610, weighted CPC $3.74 ESTIMATE. Audience numbers as slide 5 (BLS, NBHWC).
+- Slides 4–19: v3 slides 3–18, unchanged except kicker numbers/area tags; slide 12 (campaign structure) adds an Area column and an Area 1 subtotal row.
+- Slide 20 "15 · Area 2 · Demand": rows from kmt_longevity_certification_US.csv, kmt_longevity_coach_US.csv (ad group 08 split: certif/certified → certification, rest → coach/instructor) and kmt_longevity_course_US.csv (longevity courses 30/$3.08/11%, longevity courses online 20/$4.12, longevity online course 20/n/a, longevity course 10/$3.39, longevity nutrition course 10/n/a). 0-volume terms from raw/b1.txt "#0" line and the bulk CSV.
+  Not pulled (no number shown): biohacking certification/course/coach/coach certification/training, certified biohacker, biohacking instructor, longevity instructor, longevity teacher, longevity training, longevity science course. See area2_semrush_status.md.
+- Slide 21 "16 · Area 2 · Competitive price position": competitor prices from competitors.json (checked 10 Dec 2026). Program facts from site/index.html. No price for our program.
+- Slide 22 "17 · Area 2 · Ad groups, bidding and ads": group sums and weighted CPC ESTIMATES; Σ(volume × CPC) of measured Area 2 terms = $1,943/mo ESTIMATE (upper bound). Brand terms 90/$4.14, 30/$4.40, 30/n/a, 10/n/a (bulk + KMT). Ad copy ≤30/≤90 characters, approved terms only.
+- Slides 23–42: ad mockups unchanged. Slide 43: sources plus Area 2 line and "pull biohacking terms" step.
