@@ -581,8 +581,8 @@ main section[id],section[id]{scroll-margin-top:76px}
 }
 
 /* round 3: colour per stage, tighter folds, one margin, readable hero */
-:root{--forest:#0F3D33;--teal-d:#0A4950;--clay:#B4502D;--clay-d:#8F3D20;--sand:#F4EADB;--blush:#FBF0E8;
-  --s1:#0D6E75;--s2:#2C7A4B;--s3:#BF5530;--s4:#9A6B12;--s1l:#6FD3D6;--s2l:#9AD68F;--s3l:#FFA583;--s4l:#F0C460;
+:root{--forest:#0A1E3A;--teal-d:#0B2A55;--clay:#1F5FBF;--clay-d:#17499A;--sand:#EEF4FC;--blush:#F3F7FD;
+  --s1:#0B2A55;--s2:#3D6394;--s3:#1F78D1;--s4:#7A8CA6;--s1l:#5EB6FF;--s2l:#8BB6EE;--s3l:#BFD9FF;--s4l:#DCE6F2;
   --sec:clamp(48px,5.2vw,76px);--gut:max(var(--pad),calc((100vw - 1320px)/2 + var(--pad)))}
 .wrap,.hdr .bar{max-width:1320px}
 .head{margin-bottom:clamp(24px,2.8vw,40px)}
@@ -605,7 +605,7 @@ h2{font-size:clamp(32px,3.9vw,54px)}
 .aud-l h2{font-size:clamp(28px,2.9vw,40px);line-height:1.1}
 .aud-l .admit{border-left-color:var(--s4l);margin-top:24px}
 .aud-l .admit h3{color:#fff}
-.aud-l .admit p{color:#D3E4DB}
+.aud-l .admit p{color:#D6E2F2}
 .aud-l .btn{background:#fff;color:var(--forest);margin-top:24px}
 .aud-l .btn:hover{background:var(--s4l);color:var(--forest)}
 .aud-list li{padding:14px 0}
@@ -628,8 +628,8 @@ h2{font-size:clamp(32px,3.9vw,54px)}
 
 /* methodology: forest, stage colours on the path */
 #method{background:var(--forest)}
-#method .lede,#method .path p,#method .fine{color:#CFE0D6}
-#method .rows li{color:#E4EFE8}
+#method .lede,#method .path p,#method .fine{color:#D0DDEF}
+#method .rows li{color:#E6EEF9}
 .path li{--st:var(--s1l)}
 .path li:nth-child(2){--st:var(--s2l)}
 .path li:nth-child(3){--st:var(--s3l)}
@@ -651,7 +651,7 @@ h2{font-size:clamp(32px,3.9vw,54px)}
 
 /* register: teal */
 #register{background:var(--teal-d)}
-#register .reg-bg::after{background:linear-gradient(180deg,var(--teal-d) 0%,rgba(10,73,80,.55) 40%,var(--teal-d) 100%)}
+#register .reg-bg::after{background:linear-gradient(180deg,var(--teal-d) 0%,rgba(11,42,85,.55) 40%,var(--teal-d) 100%)}
 #register .eyebrow{color:var(--s4l)}
 
 @media (max-width:720px){
@@ -706,16 +706,16 @@ h2{font-size:clamp(32px,3.9vw,54px)}
 }
 
 /* round 6: the full pathway is the leading, coloured plan */
-.plan3.feat{background:linear-gradient(165deg,#BF5731 0%,#96401F 100%);color:#fff;border-top-color:var(--s4l);box-shadow:0 50px 90px -36px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.14)}
+.plan3.feat{background:linear-gradient(165deg,#2F80ED 0%,#123E8C 100%);color:#fff;border-top-color:var(--s4l);box-shadow:0 50px 90px -36px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.14)}
 .plan3.feat .badge{color:#fff;background:rgba(255,255,255,.18);padding:6px 10px;border-radius:2px}
 .plan3.feat h3{margin-top:14px}
-.plan3.feat .amt{color:#FFE7DA}
+.plan3.feat .amt{color:#DCEBFF}
 .plan3.feat .amt b{color:#fff}
-.plan3.feat .per{color:#FFE7DA}
+.plan3.feat .per{color:#DCEBFF}
 .plan3.feat .per i{background:#fff}
-.plan3.feat .btn{background:#fff;color:#7E3418;min-height:58px;font-size:17px}
-.plan3.feat .btn:hover{background:var(--s4l);color:#5E2610}
-.plan3.feat .wyg{color:#FFD9A8}
+.plan3.feat .btn{background:#fff;color:#0B2A55;min-height:58px;font-size:17px}
+.plan3.feat .btn:hover{background:var(--s4l);color:#040D24}
+.plan3.feat .wyg{color:#CFE3FF}
 .plan3.feat .ticks li{border-top-color:rgba(255,255,255,.3);color:#fff}
 .plan3.feat .ticks li::before{border-color:#fff}
 @media (min-width:1025px){.plan3.feat{margin:-16px 0}.plans3{padding:16px 0}}
