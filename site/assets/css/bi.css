@@ -733,25 +733,35 @@ h2{font-size:clamp(32px,3.9vw,54px)}
   .plans3 [data-rv],.cgrid [data-rv],.plans3>[data-rv],.cgrid>[data-rv]{opacity:1!important;transform:none!important}
 }
 
-/* round 9: About eTeacher Group card (as on longevitylifeacademy.com) */
-.et .head{margin-bottom:22px}
-.et-card{max-width:980px;margin:0 auto;padding:24px 0 0;border-radius:24px;overflow:hidden;text-align:center;color:#fff;background:linear-gradient(135deg,#0F2149 0%,#0A1E4A 100%);border:1px solid rgba(10,30,80,.25);box-shadow:0 30px 60px -30px rgba(5,20,60,.55)}
-.et-label{font:700 18px/1.3 var(--sans);color:#fff}
-.et-logo{display:block;height:64px;width:auto;margin:-10px auto}
-.et-desc{font:400 22px/33px var(--sans);color:#DCE8F6;padding:14px 34px 24px;margin:0;max-width:none}
-.et-stats{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid rgba(255,255,255,.12);margin:0;padding:0;list-style:none}
-.et-stats li{display:flex;flex-direction:column;align-items:center;gap:10px;padding:18px 12px 24px}
-.et-stats span{font:400 15px/1.7 var(--sans);color:#C5D9F0}
-.et-stats strong{display:inline-flex;align-items:baseline;gap:6px;font:600 30px/1.15 var(--sans);color:#fff}
-.et-stats em{font:400 15px/1 var(--sans);font-style:normal;color:#DCE8F6}
-.et-dot{width:12px;height:12px;border-radius:50%;background:#8EC5FF;box-shadow:0 0 0 4px rgba(142,197,255,.25);align-self:center}
+/* round 12: About eTeacher Group fold, size, spacing, white ground and card copied from the About fold on longevitylifeacademy.com */
+.sec.et{background:#fff;padding:140px 0 64px}
+.et .wrap{max-width:1040px;padding:0}
+.et .head{margin:0 0 18px;text-align:center}
+.et .eyebrow{display:inline-block;gap:0;margin:0 0 22px;font-size:18px;font-weight:500;line-height:23.4px;letter-spacing:normal;text-transform:none;color:#3F5D9A;border-radius:999px}
+.et .eyebrow::before{display:none}
+.et-card{position:relative;max-width:980px;margin:0 30px 32px;padding:24px 0 0;border-radius:24px;overflow:hidden;text-align:center;color:#fff;background:linear-gradient(135deg,#0F2149 0%,#0A1E4A 100%);border:1px solid rgba(10,30,80,.25);box-shadow:0 30px 60px -30px rgba(5,20,60,.55)}
+.et-label{font:700 18px/23.4px var(--sans);color:#fff}
+.et-brand{display:flex;align-items:center;justify-content:center;margin:2px 0 18px;height:44px}
+.et-logo{display:block;height:64px;width:auto;max-width:100%;margin:-10px 0}
+.et-desc{font:400 22px/33px var(--sans);color:#DCE8F6;padding:0 32px;margin:0;max-width:none}
+.et-strip{margin:24px 0 0;overflow:hidden}
+.et-stats{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;border-top:1px solid rgba(255,255,255,.12);margin:0;padding:0;list-style:none;overflow:hidden}
+.et-stats li{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:18px 12px;text-align:center;line-height:20.4px}
+.et-stats span{display:flex;width:100%;align-items:flex-end;justify-content:center;min-height:26.4px;margin:0 0 8px;font:400 15px/20.25px var(--sans);color:#C5D9F0}
+.et-stats strong{display:flex;align-items:center;gap:4px;font:600 30px/34.5px var(--sans);letter-spacing:-.5px;color:#fff}
+.et-stats em{letter-spacing:0;font:400 16px/16px var(--sans);font-style:normal;color:#C5D9F0}
+.et-dot{width:10px;height:10px;border-radius:50%;background:#8BC2EE;box-shadow:0 0 0 4px rgba(139,194,238,.25),0 0 12px rgba(139,194,238,.8)}
 @media (max-width:820px){
-  .et-desc{font-size:20px;line-height:30px;padding:12px 20px 20px}
+  .sec.et{padding:44px 0}
+  .et .wrap{padding:0 18px}
+  .et-card{margin:0 0 32px}
+  .et-brand{margin:2px 0 14px}
+  .et-desc{font-size:20px;line-height:30px;padding:0 22px}
   .et-stats{grid-template-columns:1fr 1fr}
-  .et-stats li{padding:16px 10px;gap:6px;border-top:1px solid rgba(255,255,255,.1)}
-  .et-stats li:first-child{grid-column:1/-1;border-top:0}
-  .et-stats li:nth-child(odd):not(:first-child){border-left:1px solid rgba(255,255,255,.1)}
-  .et-stats strong{font-size:28px}
+  .et-stats li{padding:16px 10px}
+  .et-stats span{margin:0 0 6px}
+  .et-stats li:first-child{grid-column:1/-1}
+  .et-stats strong{font-size:28px;line-height:32.2px}
 }
 
 /* round 9: lead plan in premium navy with a soft white-blue glow; larger, clearer type */
@@ -818,8 +828,5 @@ h2{font-size:clamp(32px,3.9vw,54px)}
 @media (max-width:820px){
   .plan3 .btn{padding-left:14px;padding-right:14px;gap:8px}
   #barilan .frame .tag{top:auto;bottom:10px;left:10px;right:10px}
-  .et-desc{font-size:18px;line-height:27px;padding:10px 18px 16px}
-  .et-stats li{padding:12px 10px}
-  .et-stats strong{font-size:26px}
   .ftr a{display:inline-flex;align-items:center;min-height:44px}
 }
