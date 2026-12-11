@@ -719,3 +719,16 @@ h2{font-size:clamp(32px,3.9vw,54px)}
 .plan3.feat .ticks li{border-top-color:rgba(255,255,255,.3);color:#fff}
 .plan3.feat .ticks li::before{border-color:#fff}
 @media (min-width:1025px){.plan3.feat{margin:-16px 0}.plans3{padding:16px 0}}
+
+/* round 8: phone. card folds swipe sideways instead of stacking */
+@media (max-width:820px){
+  .plans3,.cgrid{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(var(--pad) * -1);padding:6px var(--pad) 16px;scroll-padding-left:var(--pad);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .plans3::-webkit-scrollbar,.cgrid::-webkit-scrollbar{display:none}
+  .plans3>*{flex:0 0 82vw;max-width:82vw;min-width:0;box-sizing:border-box;margin:0;scroll-snap-align:start}
+  section .rail{padding-left:var(--pad);padding-right:var(--pad);scroll-padding-left:var(--pad)}
+  .cgrid>*{flex:0 0 78%;scroll-snap-align:start}
+  .cgrid>.ccard{flex-direction:column}
+  .cgrid>.ccard:not(.s4) .cimg{width:auto;aspect-ratio:2/1;min-height:0}
+  .cgrid .stg .st{display:inline}
+  .plans3 [data-rv],.cgrid [data-rv],.plans3>[data-rv],.cgrid>[data-rv]{opacity:1!important;transform:none!important}
+}
