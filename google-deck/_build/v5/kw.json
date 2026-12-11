@@ -1,0 +1,1788 @@
+{
+ "groups": [
+  {
+   "n": "01",
+   "name": "Health Coach Certification",
+   "nl": [
+    "Health Coach",
+    "Certification"
+   ],
+   "kws": [
+    {
+     "k": "health coach certification",
+     "intent": "I",
+     "vol": 4400,
+     "kd": 57.0,
+     "cpc": 6.19,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health coaching certificate",
+     "intent": "I",
+     "vol": 1000,
+     "kd": 52.0,
+     "cpc": 6.1,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health coaching certification",
+     "intent": "I",
+     "vol": 880,
+     "kd": 63.0,
+     "cpc": 6.1,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "best health coach certification",
+     "intent": "C",
+     "vol": 320,
+     "kd": 50.0,
+     "cpc": 8.36,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health coach certificate",
+     "intent": "I",
+     "vol": 210,
+     "kd": 55.0,
+     "cpc": 6.1,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "certified health coach certification",
+     "intent": "I",
+     "vol": 170,
+     "kd": 50.0,
+     "cpc": 6.1,
+     "src": "kmt_certified_health_coach_US.csv"
+    },
+    {
+     "k": "health coach certification cost",
+     "intent": "I,C",
+     "vol": 170,
+     "kd": 25.0,
+     "cpc": 4.16,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "certificate in health coaching",
+     "intent": "I",
+     "vol": 90,
+     "kd": 53.0,
+     "cpc": 6.61,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health coach certifications",
+     "intent": "I",
+     "vol": 70,
+     "kd": 46.0,
+     "cpc": 6.16,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "nutrition health coach certification",
+     "intent": "I",
+     "vol": 70,
+     "kd": 15.0,
+     "cpc": 8.54,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "pregnancy health coach certification",
+     "intent": "I",
+     "vol": 70,
+     "kd": 14.0,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "rn health coach certification",
+     "intent": "I",
+     "vol": 70,
+     "kd": 32.0,
+     "cpc": 5.59,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "women's health coach certification",
+     "intent": "I",
+     "vol": 70,
+     "kd": 36.0,
+     "cpc": 5.63,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "how to become health coach certified",
+     "intent": "I",
+     "vol": 50,
+     "kd": 24.0,
+     "cpc": 6.74,
+     "src": "kmt_certified_health_coach_US.csv"
+    },
+    {
+     "k": "how much does health coach certification cost",
+     "intent": "n/a",
+     "vol": 50,
+     "kd": null,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "nutrition and health coach certification",
+     "intent": "I",
+     "vol": 50,
+     "kd": 50.0,
+     "cpc": 5.53,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "best health coaching certification evidence-based practice united states",
+     "intent": "C",
+     "vol": 40,
+     "kd": 42.0,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "best health coaching certification for career changers",
+     "intent": "C",
+     "vol": 40,
+     "kd": 41.0,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health coach certificate programs",
+     "intent": "I",
+     "vol": 40,
+     "kd": 50.0,
+     "cpc": 9.53,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health coach certification florida",
+     "intent": "I",
+     "vol": 40,
+     "kd": 16.0,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health coach certification practice test",
+     "intent": "I",
+     "vol": 40,
+     "kd": 12.0,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health coaching certifications",
+     "intent": "I",
+     "vol": 40,
+     "kd": 50.0,
+     "cpc": 6.61,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "life and health coach certification",
+     "intent": "I",
+     "vol": 40,
+     "kd": 43.0,
+     "cpc": 8.14,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "most respected health coaching certification employers",
+     "intent": "C",
+     "vol": 40,
+     "kd": 48.0,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "natural health coach certification",
+     "intent": "I",
+     "vol": 40,
+     "kd": 43.0,
+     "cpc": 6.77,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "what is a health coach certification",
+     "intent": "I",
+     "vol": 40,
+     "kd": 50.0,
+     "cpc": 2.66,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "what is the best health coach certification",
+     "intent": "C",
+     "vol": 40,
+     "kd": 44.0,
+     "cpc": 5.48,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "affordable health coach certification",
+     "intent": "I",
+     "vol": 30,
+     "kd": 38.0,
+     "cpc": 5.18,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "american council on exercise health coach certification",
+     "intent": "I",
+     "vol": 30,
+     "kd": 21.0,
+     "cpc": 8.45,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "behavioral health coach certification",
+     "intent": "I",
+     "vol": 30,
+     "kd": 15.0,
+     "cpc": 4.87,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "best health coach certification for career changers",
+     "intent": "n/a",
+     "vol": 30,
+     "kd": null,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "best health coach certification with business training",
+     "intent": "n/a",
+     "vol": 30,
+     "kd": null,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "gut health coach certification",
+     "intent": "I",
+     "vol": 30,
+     "kd": 24.0,
+     "cpc": 4.31,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health coach certification miami",
+     "intent": "n/a",
+     "vol": 30,
+     "kd": null,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health coach certification reviews",
+     "intent": "n/a",
+     "vol": 30,
+     "kd": null,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health coaching certificate programs",
+     "intent": "n/a",
+     "vol": 30,
+     "kd": null,
+     "cpc": 8.61,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "lpn health coach certification",
+     "intent": "n/a",
+     "vol": 30,
+     "kd": null,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "most respected health coach certification",
+     "intent": "n/a",
+     "vol": 30,
+     "kd": null,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "national health coach certification",
+     "intent": "N",
+     "vol": 30,
+     "kd": 31.0,
+     "cpc": 7.69,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "national health coaching certification",
+     "intent": "N",
+     "vol": 30,
+     "kd": 34.0,
+     "cpc": 8.97,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "top health coach certification",
+     "intent": "C",
+     "vol": 30,
+     "kd": 46.0,
+     "cpc": 14.58,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "brain health coaching certification course",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 4.69,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "christian health coach certification",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 6.11,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "diabetes health coach certification",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 7.94,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "how much is a health coach certification",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 6.13,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "how to get a health coach certification",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 8.73,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "how to get health coach certification",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 8.86,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "is a health coach certification worth it",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 8.72,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "master health coach certification",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 8.8,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "wellness and health coach certification",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 13.48,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "whole health coach certification",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 5.79,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "best health coach certifications",
+     "intent": "n/a",
+     "vol": 10,
+     "kd": null,
+     "cpc": 10.18,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health coaching certification cost",
+     "intent": "n/a",
+     "vol": 10,
+     "kd": null,
+     "cpc": 4.54,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "nutritional health coach certification",
+     "intent": "n/a",
+     "vol": 10,
+     "kd": null,
+     "cpc": 8.76,
+     "src": "kmt_nutrition_coach_certification_US.csv"
+    }
+   ],
+   "vol": 8830,
+   "wcpc": 6.33,
+   "value": 52694,
+   "lead": "health coach certification"
+  },
+  {
+   "n": "02",
+   "name": "Certified Health Coach",
+   "nl": [
+    "Certified",
+    "Health Coach"
+   ],
+   "kws": [
+    {
+     "k": "certified health coach",
+     "intent": "I",
+     "vol": 1900,
+     "kd": 28.0,
+     "cpc": 6.61,
+     "src": "kmt_certified_health_coach_US.csv"
+    },
+    {
+     "k": "how to become a certified health coach",
+     "intent": "I",
+     "vol": 210,
+     "kd": 57.0,
+     "cpc": 7.1,
+     "src": "kmt_certified_health_coach_US.csv"
+    },
+    {
+     "k": "how do i become a certified health coach",
+     "intent": "I",
+     "vol": 140,
+     "kd": 49.0,
+     "cpc": 6.74,
+     "src": "kmt_certified_health_coach_US.csv"
+    },
+    {
+     "k": "how do you become a certified health coach",
+     "intent": "I",
+     "vol": 90,
+     "kd": 52.0,
+     "cpc": 6.12,
+     "src": "kmt_certified_health_coach_US.csv"
+    },
+    {
+     "k": "certified health coach programs",
+     "intent": "I",
+     "vol": 70,
+     "kd": 51.0,
+     "cpc": 9.53,
+     "src": "kmt_certified_health_coach_US.csv"
+    },
+    {
+     "k": "what is a certified health coach",
+     "intent": "I",
+     "vol": 70,
+     "kd": 50.0,
+     "cpc": 1.94,
+     "src": "kmt_certified_health_coach_US.csv"
+    },
+    {
+     "k": "how to become certified health coach",
+     "intent": "I",
+     "vol": 40,
+     "kd": 43.0,
+     "cpc": 6.74,
+     "src": "kmt_certified_health_coach_US.csv"
+    },
+    {
+     "k": "become a certified health coach",
+     "intent": "I",
+     "vol": 30,
+     "kd": 50.0,
+     "cpc": 7.52,
+     "src": "kmt_certified_health_coach_US.csv"
+    },
+    {
+     "k": "certified health coaching",
+     "intent": "I",
+     "vol": 30,
+     "kd": 60.0,
+     "cpc": 6.1,
+     "src": "kmt_certified_health_coach_US.csv"
+    }
+   ],
+   "vol": 2580,
+   "wcpc": 6.6,
+   "value": 17026,
+   "lead": "certified health coach"
+  },
+  {
+   "n": "03",
+   "name": "Wellness Coach Certification",
+   "nl": [
+    "Wellness Coach",
+    "Certification"
+   ],
+   "kws": [
+    {
+     "k": "wellness coach certification",
+     "intent": "I",
+     "vol": 1600,
+     "kd": 32.0,
+     "cpc": 5.2,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "wellness coaching certification",
+     "intent": "I",
+     "vol": 590,
+     "kd": 48.0,
+     "cpc": 5.2,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "certified wellness coach certification",
+     "intent": "I",
+     "vol": 140,
+     "kd": 41.0,
+     "cpc": 6.16,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "best wellness coach certification",
+     "intent": "C",
+     "vol": 110,
+     "kd": 23.0,
+     "cpc": 8.5,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "best wellness coaching certification programs",
+     "intent": "C",
+     "vol": 90,
+     "kd": 45.0,
+     "cpc": 9.62,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "wellness coach certificate",
+     "intent": "I",
+     "vol": 70,
+     "kd": 51.0,
+     "cpc": 5.2,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "wellness coach certification cost",
+     "intent": "I",
+     "vol": 70,
+     "kd": 19.0,
+     "cpc": 4.16,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "wellness coach certification programs",
+     "intent": "I",
+     "vol": 70,
+     "kd": 39.0,
+     "cpc": 7.72,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "wellness coaching certificate",
+     "intent": "I",
+     "vol": 70,
+     "kd": 40.0,
+     "cpc": 5.31,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "nutrition and wellness coach certification",
+     "intent": "I",
+     "vol": 50,
+     "kd": 45.0,
+     "cpc": 7.55,
+     "src": "kmt_nutrition_coach_certification_US.csv"
+    },
+    {
+     "k": "wellness coach certifications",
+     "intent": "I",
+     "vol": 50,
+     "kd": 50.0,
+     "cpc": 5.31,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "wellness coaching certification programs",
+     "intent": "I",
+     "vol": 50,
+     "kd": 45.0,
+     "cpc": 7.72,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "accreditation for wellness coaching certification programs",
+     "intent": "I",
+     "vol": 40,
+     "kd": 47.0,
+     "cpc": 0.0,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "best natural wellness coach certifications",
+     "intent": "C",
+     "vol": 40,
+     "kd": 39.0,
+     "cpc": 0.0,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "how long does wellness coach certification take",
+     "intent": "I",
+     "vol": 40,
+     "kd": 50.0,
+     "cpc": 0.0,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "how to renew wellness coach certification",
+     "intent": "I",
+     "vol": 40,
+     "kd": 5.0,
+     "cpc": 0.0,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "international wellness coach certification",
+     "intent": "I",
+     "vol": 40,
+     "kd": 54.0,
+     "cpc": 0.0,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "is natural wellness coach certification worth it",
+     "intent": "I",
+     "vol": 40,
+     "kd": 19.0,
+     "cpc": 0.0,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "natural wellness coach certification cost",
+     "intent": "I",
+     "vol": 40,
+     "kd": 0.0,
+     "cpc": 0.0,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "rn wellness coach certification",
+     "intent": "I",
+     "vol": 40,
+     "kd": 12.0,
+     "cpc": 7.32,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "wellness coach certification authority",
+     "intent": "I",
+     "vol": 40,
+     "kd": 45.0,
+     "cpc": 0.0,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "life and wellness coach certification",
+     "intent": "I",
+     "vol": 30,
+     "kd": 21.0,
+     "cpc": 5.91,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    }
+   ],
+   "vol": 3350,
+   "wcpc": 5.65,
+   "value": 17118,
+   "lead": "wellness coach certification"
+  },
+  {
+   "n": "04",
+   "name": "Health and Wellness Coach Certification",
+   "nl": [
+    "Health and Wellness",
+    "Coach Certification"
+   ],
+   "kws": [
+    {
+     "k": "health and wellness coach certification",
+     "intent": "I",
+     "vol": 880,
+     "kd": 48.0,
+     "cpc": 6.78,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health and wellness coaching certification",
+     "intent": "I",
+     "vol": 320,
+     "kd": 52.0,
+     "cpc": 6.32,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health wellness coach certification",
+     "intent": "I",
+     "vol": 210,
+     "kd": 45.0,
+     "cpc": 6.32,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "certification for health and wellness coach",
+     "intent": "I",
+     "vol": 140,
+     "kd": 53.0,
+     "cpc": 7.19,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "best health and wellness coach certification programs",
+     "intent": "C",
+     "vol": 90,
+     "kd": 42.0,
+     "cpc": 9.62,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "certificate in health and wellness coaching",
+     "intent": "I",
+     "vol": 70,
+     "kd": 44.0,
+     "cpc": 7.19,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health and wellness coach certification programs",
+     "intent": "I",
+     "vol": 50,
+     "kd": 38.0,
+     "cpc": 9.01,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health and wellness coach certificate",
+     "intent": "I",
+     "vol": 40,
+     "kd": 46.0,
+     "cpc": 6.32,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health and wellness coaching certificate",
+     "intent": "I",
+     "vol": 40,
+     "kd": 48.0,
+     "cpc": 7.19,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "advanced health & wellness coach certification",
+     "intent": "n/a",
+     "vol": 30,
+     "kd": null,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "national health and wellness coaching certification",
+     "intent": "n/a",
+     "vol": 30,
+     "kd": null,
+     "cpc": 8.77,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "emory university health and wellness coaching certificate",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 5.83,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "rn health and wellness coach certification",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 13.03,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "national health and wellness coach certification",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 8.08,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health & wellness coach certification",
+     "intent": "n/a",
+     "vol": 10,
+     "kd": null,
+     "cpc": 7.27,
+     "src": "kmt_health_coach_certification_US.csv"
+    }
+   ],
+   "vol": 1970,
+   "wcpc": 6.99,
+   "value": 13557,
+   "lead": "health and wellness coach certification"
+  },
+  {
+   "n": "05",
+   "name": "Nutrition Coach Certification",
+   "nl": [
+    "Nutrition Coach",
+    "Certification"
+   ],
+   "kws": [
+    {
+     "k": "nutrition coach certification",
+     "intent": "I",
+     "vol": 1300,
+     "kd": 36.0,
+     "cpc": 5.13,
+     "src": "kmt_nutrition_coach_certification_US.csv"
+    },
+    {
+     "k": "nutrition coaching certification",
+     "intent": "I",
+     "vol": 390,
+     "kd": 40.0,
+     "cpc": 4.57,
+     "src": "kmt_nutrition_coach_certification_US.csv"
+    },
+    {
+     "k": "best nutrition coach certification",
+     "intent": "C",
+     "vol": 210,
+     "kd": 36.0,
+     "cpc": 5.62,
+     "src": "kmt_nutrition_coach_certification_US.csv"
+    },
+    {
+     "k": "nutrition coach certification online",
+     "intent": "I",
+     "vol": 210,
+     "kd": 25.0,
+     "cpc": 8.41,
+     "src": "kmt_nutrition_coach_certification_US.csv"
+    },
+    {
+     "k": "certified nutrition coach certification",
+     "intent": "I",
+     "vol": 140,
+     "kd": 21.0,
+     "cpc": 4.48,
+     "src": "kmt_nutrition_coach_certification_US.csv"
+    },
+    {
+     "k": "nutrition coach certification cost",
+     "intent": "I,C",
+     "vol": 70,
+     "kd": 35.0,
+     "cpc": 2.5,
+     "src": "kmt_nutrition_coach_certification_US.csv"
+    },
+    {
+     "k": "nutrition coach certification programs",
+     "intent": "I",
+     "vol": 70,
+     "kd": 29.0,
+     "cpc": 5.61,
+     "src": "kmt_nutrition_coach_certification_US.csv"
+    },
+    {
+     "k": "health and nutrition coach certification",
+     "intent": "I",
+     "vol": 50,
+     "kd": 48.0,
+     "cpc": 7.1,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health nutrition coach certification",
+     "intent": "I",
+     "vol": 50,
+     "kd": 40.0,
+     "cpc": 8.54,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "nutrition coach certification program",
+     "intent": "n/a",
+     "vol": 50,
+     "kd": 33.0,
+     "cpc": 4.82,
+     "src": "kmt_nutrition_coach_certification_US.csv"
+    },
+    {
+     "k": "online nutrition coach certification",
+     "intent": "I",
+     "vol": 40,
+     "kd": 3.0,
+     "cpc": 8.41,
+     "src": "kmt_nutrition_coach_certification_US.csv"
+    },
+    {
+     "k": "fitness and nutrition coach certification",
+     "intent": "I",
+     "vol": 30,
+     "kd": 40.0,
+     "cpc": 6.37,
+     "src": "kmt_nutrition_coach_certification_US.csv"
+    },
+    {
+     "k": "nutrition coaching certification programs",
+     "intent": "I",
+     "vol": 30,
+     "kd": 20.0,
+     "cpc": 7.58,
+     "src": "kmt_nutrition_coach_certification_US.csv"
+    },
+    {
+     "k": "nutrition coaching certifications",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 6.5,
+     "src": "kmt_nutrition_coach_certification_US.csv"
+    }
+   ],
+   "vol": 2660,
+   "wcpc": 5.45,
+   "value": 14500,
+   "lead": "nutrition coach certification"
+  },
+  {
+   "n": "06",
+   "name": "Health Coach Training Program",
+   "nl": [
+    "Health Coach",
+    "Training Program"
+   ],
+   "kws": [
+    {
+     "k": "health coach training",
+     "intent": "I",
+     "vol": 1000,
+     "kd": 54.0,
+     "cpc": 7.98,
+     "src": "kmt_health_coach_training_US.csv"
+    },
+    {
+     "k": "health coach certification programs",
+     "intent": "I",
+     "vol": 320,
+     "kd": 42.0,
+     "cpc": 8.95,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health coach training programs",
+     "intent": "I",
+     "vol": 320,
+     "kd": 52.0,
+     "cpc": 9.14,
+     "src": "kmt_health_coach_training_US.csv"
+    },
+    {
+     "k": "certified health coach training",
+     "intent": "I",
+     "vol": 260,
+     "kd": 62.0,
+     "cpc": 8.57,
+     "src": "kmt_certified_health_coach_US.csv"
+    },
+    {
+     "k": "health coach training certification",
+     "intent": "I",
+     "vol": 170,
+     "kd": 56.0,
+     "cpc": 8.95,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health coach training program",
+     "intent": "I",
+     "vol": 170,
+     "kd": 64.0,
+     "cpc": 8.47,
+     "src": "kmt_health_coach_training_US.csv"
+    },
+    {
+     "k": "certified health coach training online",
+     "intent": "I",
+     "vol": 110,
+     "kd": 46.0,
+     "cpc": 7.98,
+     "src": "kmt_certified_health_coach_US.csv"
+    },
+    {
+     "k": "best health coach certification programs",
+     "intent": "C",
+     "vol": 110,
+     "kd": 49.0,
+     "cpc": 9.62,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health coaching certification programs",
+     "intent": "I",
+     "vol": 110,
+     "kd": 46.0,
+     "cpc": 9.53,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health coaching training",
+     "intent": "I",
+     "vol": 110,
+     "kd": 52.0,
+     "cpc": 8.04,
+     "src": "kmt_health_coach_training_US.csv"
+    },
+    {
+     "k": "health coach training online",
+     "intent": "I",
+     "vol": 90,
+     "kd": 58.0,
+     "cpc": 8.25,
+     "src": "kmt_health_coach_training_US.csv"
+    },
+    {
+     "k": "online health coach training",
+     "intent": "I",
+     "vol": 90,
+     "kd": 27.0,
+     "cpc": 9.83,
+     "src": "kmt_health_coach_training_US.csv"
+    },
+    {
+     "k": "health coach training courses",
+     "intent": "I",
+     "vol": 70,
+     "kd": 53.0,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_training_US.csv"
+    },
+    {
+     "k": "wellness health coach training",
+     "intent": "I",
+     "vol": 70,
+     "kd": 54.0,
+     "cpc": 8.9,
+     "src": "kmt_health_coach_training_US.csv"
+    },
+    {
+     "k": "challenges choosing health coach certification program",
+     "intent": "I",
+     "vol": 50,
+     "kd": 26.0,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health coaching certification programs client credibility",
+     "intent": "I",
+     "vol": 40,
+     "kd": 12.0,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "best health coach training",
+     "intent": "C",
+     "vol": 40,
+     "kd": 47.0,
+     "cpc": 9.97,
+     "src": "kmt_health_coach_training_US.csv"
+    },
+    {
+     "k": "best health coach certification program",
+     "intent": "C",
+     "vol": 30,
+     "kd": 47.0,
+     "cpc": 10.02,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "best health coaching certification programs",
+     "intent": "C",
+     "vol": 30,
+     "kd": 42.0,
+     "cpc": 10.02,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health coach certification program",
+     "intent": "I",
+     "vol": 30,
+     "kd": 43.0,
+     "cpc": 8.95,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health coaching certification programs in florida",
+     "intent": "n/a",
+     "vol": 30,
+     "kd": null,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "best health coach training programs",
+     "intent": "C",
+     "vol": 30,
+     "kd": 48.0,
+     "cpc": 7.93,
+     "src": "kmt_health_coach_training_US.csv"
+    },
+    {
+     "k": "top health coach certification programs",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 11.26,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "top health coaching certification programs",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 10.96,
+     "src": "kmt_health_coach_certification_US.csv"
+    }
+   ],
+   "vol": 3320,
+   "wcpc": 8.64,
+   "value": 27028,
+   "lead": "health coach training"
+  },
+  {
+   "n": "07",
+   "name": "Nurse Coach Certification",
+   "nl": [
+    "Nurse Coach",
+    "Certification"
+   ],
+   "kws": [
+    {
+     "k": "nurse health coach certification",
+     "intent": "I",
+     "vol": 140,
+     "kd": 30.0,
+     "cpc": 5.43,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "nurse wellness coach certification",
+     "intent": "I",
+     "vol": 110,
+     "kd": 34.0,
+     "cpc": 5.43,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "health coach certification for nurses",
+     "intent": "I",
+     "vol": 70,
+     "kd": 4.0,
+     "cpc": 5.43,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health coach nurse certification",
+     "intent": "I",
+     "vol": 70,
+     "kd": 34.0,
+     "cpc": 5.43,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health and wellness nurse coach certification",
+     "intent": "C",
+     "vol": 40,
+     "kd": 32.0,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    }
+   ],
+   "vol": 430,
+   "wcpc": 5.43,
+   "value": 2118,
+   "lead": "nurse health coach certification"
+  },
+  {
+   "n": "08",
+   "name": "Longevity Coach Certification",
+   "nl": [
+    "Longevity Coach",
+    "Certification"
+   ],
+   "kws": [
+    {
+     "k": "longevity coach",
+     "intent": "I",
+     "vol": 140,
+     "kd": 18.0,
+     "cpc": 3.34,
+     "src": "kmt_longevity_coach_US.csv"
+    },
+    {
+     "k": "longevity coaching",
+     "intent": "I",
+     "vol": 70,
+     "kd": 9.0,
+     "cpc": 2.66,
+     "src": "kmt_longevity_coach_US.csv"
+    },
+    {
+     "k": "longevity coach certification",
+     "intent": "I",
+     "vol": 50,
+     "kd": 8.0,
+     "cpc": 4.32,
+     "src": "kmt_longevity_certification_US.csv"
+    },
+    {
+     "k": "longevity certification",
+     "intent": "I",
+     "vol": 40,
+     "kd": 3.0,
+     "cpc": 4.69,
+     "src": "kmt_longevity_certification_US.csv"
+    },
+    {
+     "k": "best longevity coach certification",
+     "intent": "?",
+     "vol": 20,
+     "kd": null,
+     "cpc": 5.6,
+     "src": "kmt_longevity_certification_US.csv"
+    },
+    {
+     "k": "longevity certificate",
+     "intent": "?",
+     "vol": 20,
+     "kd": null,
+     "cpc": 3.94,
+     "src": "kmt_longevity_certification_US.csv"
+    },
+    {
+     "k": "longevity certification course",
+     "intent": "?",
+     "vol": 20,
+     "kd": null,
+     "cpc": 5.76,
+     "src": "kmt_longevity_certification_US.csv"
+    },
+    {
+     "k": "longevity coaching certification",
+     "intent": "?",
+     "vol": 20,
+     "kd": null,
+     "cpc": 4.98,
+     "src": "kmt_longevity_certification_US.csv"
+    },
+    {
+     "k": "certified longevity coach",
+     "intent": "?",
+     "vol": 20,
+     "kd": null,
+     "cpc": 3.66,
+     "src": "kmt_longevity_coach_US.csv"
+    },
+    {
+     "k": "longevity health coach",
+     "intent": "?",
+     "vol": 20,
+     "kd": null,
+     "cpc": 4.01,
+     "src": "kmt_longevity_coach_US.csv"
+    },
+    {
+     "k": "the longevity coach",
+     "intent": "?",
+     "vol": 20,
+     "kd": null,
+     "cpc": 0.0,
+     "src": "kmt_longevity_coach_US.csv"
+    },
+    {
+     "k": "what is a longevity coach",
+     "intent": "?",
+     "vol": 20,
+     "kd": null,
+     "cpc": 1.96,
+     "src": "kmt_longevity_coach_US.csv"
+    },
+    {
+     "k": "longevity specialist certification",
+     "intent": "?",
+     "vol": 10,
+     "kd": null,
+     "cpc": 0.0,
+     "src": "kmt_longevity_certification_US.csv"
+    },
+    {
+     "k": "coach longevity",
+     "intent": "?",
+     "vol": 10,
+     "kd": null,
+     "cpc": 0.0,
+     "src": "kmt_longevity_coach_US.csv"
+    },
+    {
+     "k": "longevity coach course",
+     "intent": "?",
+     "vol": 10,
+     "kd": null,
+     "cpc": 0.0,
+     "src": "kmt_longevity_coach_US.csv"
+    },
+    {
+     "k": "longevity coaches",
+     "intent": "?",
+     "vol": 10,
+     "kd": null,
+     "cpc": 3.82,
+     "src": "kmt_longevity_coach_US.csv"
+    },
+    {
+     "k": "longevity coaching program",
+     "intent": "?",
+     "vol": 10,
+     "kd": null,
+     "cpc": 0.0,
+     "src": "kmt_longevity_coach_US.csv"
+    },
+    {
+     "k": "longevity health coaching",
+     "intent": "?",
+     "vol": 10,
+     "kd": null,
+     "cpc": 4.01,
+     "src": "kmt_longevity_coach_US.csv"
+    }
+   ],
+   "vol": 520,
+   "wcpc": 3.77,
+   "value": 1734,
+   "lead": "longevity coach"
+  },
+  {
+   "n": "09",
+   "name": "Sleep Coach Certification",
+   "nl": [
+    "Sleep Coach",
+    "Certification"
+   ],
+   "kws": [
+    {
+     "k": "sleep coach certification",
+     "intent": "I",
+     "vol": 110,
+     "kd": 23.0,
+     "cpc": 2.58,
+     "src": "kmt_sleep_coach_certification_US.csv"
+    },
+    {
+     "k": "adult sleep coach certification",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 5.2,
+     "src": "kmt_sleep_coach_certification_US.csv"
+    },
+    {
+     "k": "gentle sleep coach certification program",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 0.0,
+     "src": "kmt_sleep_coach_certification_US.csv"
+    },
+    {
+     "k": "sleep coach certification online",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 3.96,
+     "src": "kmt_sleep_coach_certification_US.csv"
+    },
+    {
+     "k": "sleep coach certification program",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 0.0,
+     "src": "kmt_sleep_coach_certification_US.csv"
+    },
+    {
+     "k": "sleep coaching certification",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 3.09,
+     "src": "kmt_sleep_coach_certification_US.csv"
+    },
+    {
+     "k": "sleep science coach certification",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 3.54,
+     "src": "kmt_sleep_coach_certification_US.csv"
+    },
+    {
+     "k": "best sleep coach certification online",
+     "intent": "n/a",
+     "vol": 10,
+     "kd": null,
+     "cpc": 0.0,
+     "src": "kmt_sleep_coach_certification_US.csv"
+    }
+   ],
+   "vol": 240,
+   "wcpc": 3.16,
+   "value": 600,
+   "lead": "sleep coach certification"
+  },
+  {
+   "n": "10",
+   "name": "Health Coach Certification Online",
+   "nl": [
+    "Online Health Coach",
+    "Certification"
+   ],
+   "kws": [
+    {
+     "k": "health coach certification online",
+     "intent": "I",
+     "vol": 1000,
+     "kd": 46.0,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "online health coach certification",
+     "intent": "I",
+     "vol": 170,
+     "kd": 5.0,
+     "cpc": 7.98,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "wellness coach certification online",
+     "intent": "I",
+     "vol": 140,
+     "kd": 31.0,
+     "cpc": 8.55,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "health and wellness coach certification online",
+     "intent": "I",
+     "vol": 110,
+     "kd": 44.0,
+     "cpc": 8.23,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "best online health coach certification program",
+     "intent": "C",
+     "vol": 90,
+     "kd": 34.0,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "online wellness coach certification",
+     "intent": "I",
+     "vol": 90,
+     "kd": 38.0,
+     "cpc": 7.67,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "health coaching certification online",
+     "intent": "I",
+     "vol": 50,
+     "kd": 49.0,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "best online health coach certification programs 2026",
+     "intent": "C",
+     "vol": 40,
+     "kd": 8.0,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "online health coaching certification",
+     "intent": "I",
+     "vol": 40,
+     "kd": 42.0,
+     "cpc": 8.63,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "wellness coach board certification online",
+     "intent": "I",
+     "vol": 40,
+     "kd": 23.0,
+     "cpc": 0.0,
+     "src": "kmt_wellness_coach_certification_US.csv"
+    },
+    {
+     "k": "best carnivore diet health coach certification online",
+     "intent": "n/a",
+     "vol": 30,
+     "kd": null,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "best health coach certification online",
+     "intent": "C",
+     "vol": 30,
+     "kd": 46.0,
+     "cpc": 7.76,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "best metabolic health coach certification online",
+     "intent": "n/a",
+     "vol": 30,
+     "kd": null,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "best online health coach certification",
+     "intent": "C",
+     "vol": 30,
+     "kd": 41.0,
+     "cpc": 7.39,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "health & wellness coach certification online",
+     "intent": "n/a",
+     "vol": 30,
+     "kd": null,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "master health & wellness coach certification online",
+     "intent": "n/a",
+     "vol": 30,
+     "kd": null,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "online advanced health & wellness coach certification",
+     "intent": "n/a",
+     "vol": 30,
+     "kd": null,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "online advanced health coach certification",
+     "intent": "n/a",
+     "vol": 30,
+     "kd": null,
+     "cpc": 0.0,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "online health coach certification programs",
+     "intent": "I",
+     "vol": 30,
+     "kd": 41.0,
+     "cpc": 12.76,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "online health coaching certification programs",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 9.9,
+     "src": "kmt_health_coach_certification_US.csv"
+    },
+    {
+     "k": "online health and wellness coach certification",
+     "intent": "n/a",
+     "vol": 20,
+     "kd": null,
+     "cpc": 8.59,
+     "src": "kmt_health_coach_certification_US.csv"
+    }
+   ],
+   "vol": 2080,
+   "wcpc": 8.38,
+   "value": 5702,
+   "lead": "health coach certification online"
+  }
+ ],
+ "brands": [
+  {
+   "k": "nbhwc",
+   "intent": "Navigational",
+   "vol": 2400,
+   "kd": 16.0,
+   "cpc": 3.75,
+   "src": "keyword_overview_bulk_20_terms_US.csv"
+  },
+  {
+   "k": "iin health coach",
+   "intent": "Navigational",
+   "vol": 880,
+   "kd": 18.0,
+   "cpc": 4.87,
+   "src": "keyword_overview_bulk_20_terms_US.csv"
+  },
+  {
+   "k": "wellcoaches",
+   "intent": "Navigational",
+   "vol": 720,
+   "kd": 36.0,
+   "cpc": 2.26,
+   "src": "keyword_overview_bulk_20_terms_US.csv"
+  },
+  {
+   "k": "precision nutrition certification",
+   "intent": "Commercial",
+   "vol": 590,
+   "kd": 54.0,
+   "cpc": 3.7,
+   "src": "keyword_overview_bulk_20_terms_US.csv"
+  },
+  {
+   "k": "ace health coach certification",
+   "intent": "I",
+   "vol": 590,
+   "kd": 26.0,
+   "cpc": 5.81,
+   "src": "kmt_health_coach_certification_US.csv"
+  },
+  {
+   "k": "nasm wellness coach certification",
+   "intent": "I,N",
+   "vol": 140,
+   "kd": 23.0,
+   "cpc": 10.38,
+   "src": "kmt_wellness_coach_certification_US.csv"
+  },
+  {
+   "k": "spencer institute longevity coach certification",
+   "intent": "N",
+   "vol": 90,
+   "kd": 15.0,
+   "cpc": 4.14,
+   "src": "kmt_longevity_certification_US.csv"
+  },
+  {
+   "k": "afpa holistic health coach certification",
+   "intent": "N",
+   "vol": 140,
+   "kd": 35.0,
+   "cpc": 27.01,
+   "src": "kmt_health_coach_certification_US.csv"
+  }
+ ],
+ "bulk": [
+  {
+   "k": "nbhwc",
+   "intent": "Navigational",
+   "vol": 2400,
+   "kd": 16.0,
+   "cpc": 3.75,
+   "src": "keyword_overview_bulk_20_terms_US.csv"
+  },
+  {
+   "k": "iin health coach",
+   "intent": "Navigational",
+   "vol": 880,
+   "kd": 18.0,
+   "cpc": 4.87,
+   "src": "keyword_overview_bulk_20_terms_US.csv"
+  },
+  {
+   "k": "wellcoaches",
+   "intent": "Navigational",
+   "vol": 720,
+   "kd": 36.0,
+   "cpc": 2.26,
+   "src": "keyword_overview_bulk_20_terms_US.csv"
+  },
+  {
+   "k": "precision nutrition certification",
+   "intent": "Commercial",
+   "vol": 590,
+   "kd": 54.0,
+   "cpc": 3.7,
+   "src": "keyword_overview_bulk_20_terms_US.csv"
+  },
+  {
+   "k": "duke integrative health coach",
+   "intent": "n/a",
+   "vol": 20,
+   "kd": null,
+   "cpc": 5.95,
+   "src": "keyword_overview_bulk_20_terms_US.csv"
+  },
+  {
+   "k": "how to become a longevity coach",
+   "intent": "n/a",
+   "vol": 0,
+   "kd": null,
+   "cpc": 0.0,
+   "src": "keyword_overview_bulk_20_terms_US.csv"
+  },
+  {
+   "k": "longevity course online",
+   "intent": "n/a",
+   "vol": 0,
+   "kd": null,
+   "cpc": 2.38,
+   "src": "keyword_overview_bulk_20_terms_US.csv"
+  }
+ ]
+}
