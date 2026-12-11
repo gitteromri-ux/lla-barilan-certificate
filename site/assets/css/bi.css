@@ -812,3 +812,14 @@ h2{font-size:clamp(32px,3.9vw,54px)}
   .aud-list li,.aud-list li:last-child{flex:0 0 68%;scroll-snap-align:start;display:block;padding:16px 16px 18px;border:0;border-top:3px solid var(--royal);border-radius:4px;background:#fff;box-shadow:var(--sh);font-size:17px;line-height:1.4;opacity:1!important;transform:none!important}
   .aud-list li b{display:block;margin-bottom:8px}
 }
+
+/* round 11: phone fixes from the independent review */
+.plan3 .btn svg{flex:0 0 16px;width:16px;height:16px}
+@media (max-width:820px){
+  .plan3 .btn{padding-left:14px;padding-right:14px;gap:8px}
+  #barilan .frame .tag{top:auto;bottom:10px;left:10px;right:10px}
+  .et-desc{font-size:18px;line-height:27px;padding:10px 18px 16px}
+  .et-stats li{padding:12px 10px}
+  .et-stats strong{font-size:26px}
+  .ftr a{display:inline-flex;align-items:center;min-height:44px}
+}
