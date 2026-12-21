@@ -44,7 +44,7 @@ references:
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4400203/"
   - n: 10
     text: "Goyal M, Singh S, Sibinga EMS, et al. Meditation programs for psychological stress and well-being: a systematic review and meta-analysis. JAMA Intern Med. 2014;174(3):357-68. doi:10.1001/jamainternmed.2013.13018"
-    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4142584/"
+    url: "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/1809754"
   - n: 11
     text: "National Heart, Lung, and Blood Institute. Sleep apnea: symptoms [Internet]. Bethesda (MD): NHLBI; 2025 Jan 9 [cited 2026 Nov 17]."
     url: "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms"
