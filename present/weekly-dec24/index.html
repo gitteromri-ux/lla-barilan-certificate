@@ -70,6 +70,11 @@ td{padding:8px 10px;text-align:right;font-weight:700;border-bottom:1px solid #1a
 .lad .n{font-size:60px;font-weight:900;line-height:1}.lad .u{font-size:21px;font-weight:800}
 .wk{position:absolute;bottom:150px;border-radius:22px 22px 0 0;box-sizing:border-box;text-align:center;display:flex;flex-direction:column;justify-content:flex-end;padding:0 10px 18px;color:#06101c}
 .wk .n{font-size:66px;font-weight:900;line-height:1;letter-spacing:-2px}.wk .u{font-size:27px;font-weight:800;margin-top:6px}
+.s{cursor:pointer}
+#bp,#bn{position:fixed;bottom:14px;z-index:20;width:76px;height:76px;border-radius:50%;border:0;background:#ffd34d;color:#05070d;font:900 44px/1 Inter,Arial,sans-serif;cursor:pointer;box-shadow:0 6px 24px #000a;-webkit-tap-highlight-color:transparent;touch-action:manipulation;padding:0 0 6px}
+#bp{left:14px}#bn{right:14px}#bp:disabled,#bn:disabled{opacity:.25}
+#nav{position:fixed;left:0;right:0;bottom:12px;text-align:center;font:800 18px Inter,Arial,sans-serif;color:#ffd34d;z-index:5;pointer-events:none;text-shadow:0 2px 6px #000}
+@media (max-width:700px){#bp,#bn{width:60px;height:60px;font-size:34px}#nav{font-size:15px}}
 </style></head><body>
 <div id="stage">
 <section class="s on">
@@ -206,13 +211,19 @@ td{padding:8px 10px;text-align:right;font-weight:700;border-bottom:1px solid #1a
 <div class="bot">Targets: <b>7 leads a day</b> from today · <b>12 to 15 a day</b> from Sun Dec 27 · Dashboard shared at our next meeting</div>
 <div class="pg">9 / 9</div></section>
 </div>
-<div id="nav">tap or use the arrow keys to move</div>
+<button id="bp" type="button" aria-label="Previous slide">&#8249;</button><button id="bn" type="button" aria-label="Next slide">&#8250;</button>
+<div id="nav"></div>
 <script>
-(function(){var st=document.getElementById('stage'),ss=[].slice.call(document.querySelectorAll('.s')),i=0;
+(function(){var st=document.getElementById('stage'),ss=[].slice.call(document.querySelectorAll('.s')),i=0,bp=document.getElementById('bp'),bn=document.getElementById('bn'),nav=document.getElementById('nav'),x0=null,y0=null,sw=0;
 function fit(){var k=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform='translate(-50%,-50%) scale('+k+')';st.style.transformOrigin='center center';}
-function go(n){i=Math.max(0,Math.min(ss.length-1,n));ss.forEach(function(s,j){s.classList.toggle('on',j===i);});location.hash='#'+(i+1);}
-addEventListener('resize',fit);fit();
-addEventListener('keydown',function(e){if(['ArrowRight','PageDown',' ','Enter'].indexOf(e.key)>-1)go(i+1);if(['ArrowLeft','PageUp','Backspace'].indexOf(e.key)>-1)go(i-1);});
-document.addEventListener('click',function(e){go(i+(e.clientX<innerWidth*0.25?-1:1));});
-var h=parseInt((location.hash||'').slice(1),10);if(h>=1&&h<=ss.length)go(h-1);})();
+function go(n){i=Math.max(0,Math.min(ss.length-1,n));ss.forEach(function(s,j){s.classList.toggle('on',j===i);});bp.disabled=i===0;bn.disabled=i===ss.length-1;nav.textContent='Slide '+(i+1)+' of '+ss.length+' \u00b7 press the yellow arrows';try{history.replaceState(null,'','#'+(i+1));}catch(e){}}
+addEventListener('resize',fit);addEventListener('orientationchange',fit);fit();
+addEventListener('keydown',function(e){if(['ArrowRight','ArrowDown','PageDown',' ','Enter'].indexOf(e.key)>-1){e.preventDefault();go(i+1);}if(['ArrowLeft','ArrowUp','PageUp','Backspace'].indexOf(e.key)>-1){e.preventDefault();go(i-1);}});
+bp.addEventListener('click',function(e){e.stopPropagation();go(i-1);});
+bn.addEventListener('click',function(e){e.stopPropagation();go(i+1);});
+document.addEventListener('click',function(e){if(e.target===bp||e.target===bn)return;if(Date.now()-sw<500)return;go(i+(e.clientX<innerWidth*0.25?-1:1));});
+document.addEventListener('touchstart',function(e){var t=e.changedTouches[0];x0=t.clientX;y0=t.clientY;},{passive:true});
+document.addEventListener('touchend',function(e){if(x0===null)return;var t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0;x0=null;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)){sw=Date.now();go(i+(dx<0?1:-1));}},{passive:true});
+addEventListener('hashchange',function(){var h=parseInt((location.hash||'').slice(1),10);if(h>=1&&h<=ss.length&&h-1!==i)go(h-1);});
+var h=parseInt((location.hash||'').slice(1),10);go(h>=1&&h<=ss.length?h-1:0);})();
 </script></body></html>
