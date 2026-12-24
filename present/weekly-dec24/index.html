@@ -24,7 +24,7 @@ h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:84px;l
 .bot b{color:#ffd34d}
 .k{position:absolute;background:#0c1a30;border:2px solid #23375e;border-radius:18px;box-sizing:border-box;padding:16px 20px}
 .k .n{font-size:58px;font-weight:900;line-height:1.05;letter-spacing:-1px}.k .l{font-size:23px;color:#b9c8e6;font-weight:700;margin-top:4px}
-table{border-collapse:collapse;font-size:25px;width:100%}th{font-size:21px;color:#9cc4ff;text-align:right;font-weight:800;padding:6px 10px;border-bottom:2px solid #23375e}th:first-child,td:first-child{text-align:left}
+table{border-collapse:collapse;font-size:25px;width:100%}th{white-space:nowrap;font-size:21px;color:#9cc4ff;text-align:right;font-weight:800;padding:6px 10px;border-bottom:2px solid #23375e}th:first-child,td:first-child{text-align:left}
 td{padding:8px 10px;text-align:right;font-weight:700;border-bottom:1px solid #1a2744}tr.tot td{color:#ffd34d;font-weight:900;border-bottom:0}
 .box{position:absolute;box-sizing:border-box}
 .ttl{font-size:23px;font-weight:900;letter-spacing:1.6px;color:#ffd34d;text-transform:uppercase;margin-bottom:10px}
@@ -34,11 +34,11 @@ td{padding:8px 10px;text-align:right;font-weight:700;border-bottom:1px solid #1a
 .ad .hl{color:#1a0dab;font-size:26px;line-height:1.2;margin-bottom:5px}.ad .ds{font-size:19px;line-height:1.35;color:#4d5156}
 .st li{font-size:24px;line-height:1.32;margin-bottom:8px;color:#e2e9f8}.st ul{margin:0;padding-left:24px}
 .jr{background:#0c1a30;border:2px solid #23375e;border-radius:18px;padding:16px 18px 14px}
-.step{display:flex;gap:14px;align-items:flex-start;padding:8px 10px;border-radius:12px;font-size:23px;line-height:1.25;color:#8ea0c4;animation:hl 12.5s infinite}
+.step{display:flex;gap:14px;align-items:flex-start;padding:8px 10px;border-radius:12px;font-size:23px;line-height:1.25;color:#8ea0c4;animation:hl 10s infinite}
 .step b{color:inherit}.step .tm{font-weight:900;min-width:92px;font-variant-numeric:tabular-nums}
-.step:nth-child(1){animation-delay:0s}.step:nth-child(2){animation-delay:2.5s}.step:nth-child(3){animation-delay:5s}.step:nth-child(4){animation-delay:7.5s}.step:nth-child(5){animation-delay:10s}
-@keyframes hl{0%,19.9%{background:#ffd34d;color:#000}20%,100%{background:transparent;color:#8ea0c4}}
-.bar{height:8px;border-radius:8px;background:#1a2744;margin:10px 4px 2px;overflow:hidden}.bar i{display:block;height:100%;background:#3ee07a;animation:pr 12.5s linear infinite}
+.step:nth-child(1){animation-delay:0s}.step:nth-child(2){animation-delay:2.5s}.step:nth-child(3){animation-delay:5s}.step:nth-child(4){animation-delay:7.5s}
+@keyframes hl{0%,24.9%{background:#ffd34d;color:#000}25%,100%{background:transparent;color:#8ea0c4}}
+.bar{height:8px;border-radius:8px;background:#1a2744;margin:10px 4px 2px;overflow:hidden}.bar i{display:block;height:100%;background:#3ee07a;animation:pr 10s linear infinite}
 @keyframes pr{from{width:0}to{width:100%}}
 .note{font-size:19px;color:#8ea0c4;margin-top:8px;line-height:1.3}
 .frame{background:#1b2233;border-radius:16px;padding:30px 8px 8px;position:relative;box-sizing:border-box}
@@ -93,22 +93,21 @@ td{padding:8px 10px;text-align:right;font-weight:700;border-bottom:1px solid #1a
 <div class="k" style="left:284px;top:348px;width:212px;height:150px"><div class="n">72</div><div class="l">Page visits</div></div>
 <div class="k" style="left:508px;top:348px;width:212px;height:150px;border-color:#3ee07a;background:#06200f"><div class="n" style="color:#3ee07a">1</div><div class="l">Lead · Dec 24</div></div>
 <div class="box" style="left:60px;top:516px;width:660px"><table><tr><th>Day</th><th>Spent</th><th>Ad views</th><th>Clicks</th><th>Leads</th></tr>
-<tr><td>Tue Dec 22</td><td>$9.21</td><td>92</td><td>4</td><td>0</td></tr><tr><td>Wed Dec 23</td><td>$136.72</td><td>880</td><td>32</td><td>0</td></tr><tr><td>Thu Dec 24, morning</td><td>$197.95</td><td>842</td><td>34</td><td>1</td></tr><tr class="tot"><td>Total</td><td>$343.88</td><td>1,814</td><td>70</td><td>1</td></tr></table></div>
-<div class="box st" style="left:60px;top:748px;width:660px"><div class="ttl">Strategy</div><ul><li><b>Two campaigns.</b> One reaches people searching for health, wellness and nutrition coach certification. One reaches people searching for longevity training.</li><li><b>321 keywords</b>, 48 ad groups, every ad leads only to the Bar-Ilan program page.</li><li><b>Dec 24:</b> off-target searches blocked, bidding tuned, lead tracking tightened.</li></ul></div>
+<tr><td>Tue Dec 22</td><td>$9.21</td><td>92</td><td>4</td><td>0</td></tr><tr><td>Wed Dec 23</td><td>$136.72</td><td>880</td><td>32</td><td>0</td></tr><tr><td>Thu Dec 24</td><td>$197.95</td><td>842</td><td>34</td><td>1</td></tr><tr class="tot"><td>Total</td><td>$343.88</td><td>1,814</td><td>70</td><td>1</td></tr></table></div>
+<div class="box st" style="left:60px;top:776px;width:660px"><div class="ttl">Strategy</div><ul><li><b>Two campaigns:</b> coach-certification searches and longevity-training searches.</li><li><b>321 keywords</b>, 48 ad groups. Every ad leads only to the program page.</li><li><b>Dec 24:</b> off-target searches blocked, bidding tuned.</li></ul></div>
 <div class="box" style="left:752px;top:186px;width:560px"><div class="ttl">Live ads on Google</div>
 <div class="ad"><div class="sp">Sponsored</div><div class="site"><div class="fav">LLA</div><div><div class="nm">Longevity Life Academy</div><div class="url">www.longevitylifeacademy.com › bar-ilan › longevity</div></div></div><div class="hl">Become a Longevity Instructor | Longevity Instructor Pathway | Online, Instructor-Led</div><div class="ds">Train to teach longevity: a professional certificate with practicum and capstone. Proposed certificate through Bar-Ilan Akadima, subject to final approval.</div></div>
 <div class="ad"><div class="sp">Sponsored</div><div class="site"><div class="fav">LLA</div><div><div class="nm">Longevity Life Academy</div><div class="url">www.longevitylifeacademy.com › bar-ilan › coaching</div></div></div><div class="hl">Health Coaches: Add Longevity | Add a Longevity Specialty | Six Courses Plus Practicum</div><div class="ds">Go beyond general health coaching with longevity and wellbeing advisory training. Professional Certificate in Longevity and Lifelong Wellbeing Advisory Practice.</div></div>
 <div class="ad" style="margin-bottom:0"><div class="sp">Sponsored</div><div class="site"><div class="fav">LLA</div><div><div class="nm">Longevity Life Academy</div><div class="url">www.longevitylifeacademy.com › bar-ilan › longevity</div></div></div><div class="hl">Longevity Professional Pathway | Go Beyond a Coach Certificate | Live, Not Self-Paced</div><div class="ds">Go beyond a self-paced certificate: live training to teach and advise on longevity.</div></div></div>
 <div class="box" style="left:1344px;top:186px;width:516px"><div class="ttl">The first lead, replayed</div>
-<div class="jr"><div class="step"><span class="tm">0:00</span><span><b>Taps our Google ad</b> after a longevity science search. Android phone, Oklahoma.</span></div>
-<div class="step"><span class="tm">0:01</span><span><b>Program page opens.</b></span></div>
+<div class="jr"><div class="step"><span class="tm">0:00</span><span><b>Lands on the program page</b> from our Google ad. Android phone, Oklahoma.</span></div>
 <div class="step"><span class="tm">0:14</span><span><b>Taps “Request program information”.</b> The form opens.</span></div>
 <div class="step"><span class="tm">0:28</span><span><b>Fills 5 fields and sends.</b></span></div>
 <div class="step"><span class="tm">0:29</span><span><b>Lead accepted</b> and passed to the sales team.</span></div>
 <div class="bar"><i></i></div></div>
-<div class="note">Dec 23, 9:04 PM US Eastern. Rebuilt from the page’s own event log. Screen video is kept only for visitors who accept cookies, and this visitor did not.</div>
+<div class="note">Dec 23, 9:04 PM US Eastern. 29 seconds from landing to lead. Rebuilt from the page’s event log.</div>
 <div class="ttl" style="margin-top:16px">Where every click lands</div>
-<div class="frame" style="width:516px;height:351px"><div class="vp" style="width:500px;height:313px"><iframe src="https://www.longevitylifeacademy.com/bar-ilan/?clean=1&mon_test=1" width="1280" height="800" scrolling="no" style="border:0;transform:scale(.3906);transform-origin:0 0;pointer-events:none" title="Program page"></iframe></div></div></div>
+<div class="frame" style="width:516px;height:310px"><div class="vp" style="width:500px;height:272px"><iframe src="https://www.longevitylifeacademy.com/bar-ilan/?clean=1&mon_test=1" width="1280" height="696" scrolling="no" style="border:0;transform:scale(.3906);transform-origin:0 0;pointer-events:none" title="Program page"></iframe></div></div></div>
 <div class="pg">2 / 5</div></section>
 
 <!-- 3 MEDIA PLAN -->
